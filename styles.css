@@ -620,6 +620,62 @@ ul, ol { padding: 0; list-style: none; }
 .precio__detalle dt { font-family: var(--f-display); font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
 .precio__detalle dd { margin-top: 4px; color: var(--oscuro-suave); }
 
+/* Usuarios ilimitados ----------------------------------------------------------- */
+.equipo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 980px; margin: 70px auto 0; }
+.equipo__col { padding: 36px; border: 1px solid var(--oscuro-borde); border-radius: 30px; background: var(--oscuro-tarjeta); }
+.equipo__col .precio__nombre { color: var(--oscuro-suave); }
+.equipo__col--si {
+  border-color: #1f3d46;
+  background: radial-gradient(120% 90% at 0% 0%, rgba(77, 182, 204, 0.2), rgba(77, 182, 204, 0) 55%), var(--oscuro-tarjeta);
+}
+.equipo__col--si .precio__nombre { color: var(--petroleo-claro); }
+.equipo__lista { display: grid; gap: 14px; margin-top: 24px; }
+.equipo__lista li { display: flex; align-items: flex-start; gap: 12px; line-height: 1.45; }
+.equipo__lista .ico { flex: none; margin-top: 2px; color: var(--petroleo); stroke-width: 2.2; }
+.equipo__lista--no li { color: var(--oscuro-suave); }
+.equipo__lista--no .ico { color: #c0605a; transform: rotate(45deg); }
+
+/* Planes -------------------------------------------------------------------- */
+.planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1080px; margin: 70px auto 0; }
+.plan { display: flex; flex-direction: column; align-items: flex-start; padding: 34px; border: 1px solid var(--oscuro-borde); border-radius: 30px; background: var(--oscuro-tarjeta); }
+.plan .precio__nombre { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--oscuro-suave); }
+.plan--destacado {
+  border-color: #1f3d46;
+  background: radial-gradient(120% 90% at 0% 0%, rgba(77, 182, 204, 0.22), rgba(77, 182, 204, 0) 55%), var(--oscuro-tarjeta);
+}
+.plan--destacado .precio__nombre { color: var(--petroleo-claro); }
+.plan__marca { padding: 3px 9px; border-radius: 99px; background: rgba(77, 182, 204, 0.14); font-size: 10.5px; letter-spacing: 0.05em; }
+.plan__monto { margin-top: 16px; font-family: var(--f-display); font-size: clamp(34px, 3.6vw, 44px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; }
+.plan__monto small { font-family: var(--f-texto); font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--oscuro-suave); }
+.plan__para { margin-top: 14px; font-family: var(--f-display); font-size: 22px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2; }
+.plan .precio__lista { margin: 24px 0 30px; }
+.plan .boton { margin-top: auto; }
+.precio__detalle--ancho { grid-column: 1 / -1; }
+.precio__detalle--ancho dl { grid-template-columns: repeat(3, 1fr); }
+.precio__detalle--ancho dl div, .precio__detalle--ancho dl div:first-child { padding-top: 0; border-top: 0; }
+
+/* Botón flotante de WhatsApp -------------------------------------------------- */
+.wa-flotante {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 20px 0 16px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #06331a;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 12px 28px -10px rgba(11, 13, 16, 0.55);
+  transition: transform 0.2s var(--suave);
+}
+.wa-flotante:hover { transform: translateY(-2px); }
+.wa-flotante svg { width: 24px; height: 24px; fill: currentColor; }
+
 .preguntas__cabeza { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
 .preguntas__cabeza p { color: var(--oscuro-suave); text-align: right; }
 .preguntas__cabeza a { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--petroleo); font-weight: 500; }
@@ -692,11 +748,12 @@ ul, ol { padding: 0; list-style: none; }
 
 @media (max-width: 960px) {
   .modulos { grid-template-columns: repeat(2, 1fr); }
+  .planes { grid-template-columns: 1fr; max-width: 560px; }
   .pie__arriba { grid-template-columns: 1fr 1fr; }
   .pie__marca { grid-column: 1 / -1; }
 }
 
-@media (max-width: 880px) {
+@media (max-width: 1000px) {
   .nav__enlaces, .nav__entrar { display: none; }
   .nav__acciones { margin-left: auto; gap: 6px; }
   .nav__menu { display: grid; }
@@ -705,6 +762,10 @@ ul, ol { padding: 0; list-style: none; }
 @media (max-width: 820px) {
   .pasos { grid-template-columns: 1fr; }
   .precio { grid-template-columns: 1fr; }
+  .equipo { grid-template-columns: 1fr; }
+  .precio__detalle--ancho dl { grid-template-columns: 1fr; }
+  .precio__detalle--ancho dl div { padding-top: 22px; border-top: 1px solid var(--oscuro-borde); }
+  .precio__detalle--ancho dl div:first-child { padding-top: 0; border-top: 0; }
   .preguntas__cabeza p { text-align: left; }
   .horizonte { height: 200px; }
   .horizonte::before { top: 80px; }
@@ -730,7 +791,11 @@ ul, ol { padding: 0; list-style: none; }
   .modulo--ancho { grid-column: auto; }
   .modulo { min-height: 0; }
   .modulo h3 { margin-top: 24px; }
-  .precio__tarjeta, .precio__detalle { padding: 28px; }
+  .precio__tarjeta, .precio__detalle, .plan, .equipo__col { padding: 28px; }
+  .wa-flotante { right: 14px; bottom: 14px; width: 54px; height: 54px; padding: 0; justify-content: center; }
+  .wa-flotante span { display: none; }
+  .wa-flotante svg { width: 28px; height: 28px; }
+  .pie { padding-bottom: 80px; }
   .pregunta summary { padding: 18px; font-size: 16px; }
   .pregunta p { padding: 0 18px 20px; }
   .pie__arriba { grid-template-columns: 1fr; }

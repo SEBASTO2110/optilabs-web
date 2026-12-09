@@ -53,6 +53,94 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 <script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Necesito saber de sistemas para usar OptiLabs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Si sabes cobrar, sabes usar la caja. Te ayudamos a configurar tu negocio y a subir tus productos, y cada pantalla dice lo que hace en palabras simples."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tengo que instalar algo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Funciona en el navegador del computador, la tablet o el celular. Si tienes lector de códigos de barras, lo conectas y la caja lo reconoce."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo traer mis productos y clientes desde Excel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Guardas tu hoja como CSV y la subes. Antes de cargar ves fila por fila qué se crea, qué se omite y qué tiene error; si algo sale mal, la importación se deshace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tengo que usar todos los módulos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tú decides cuáles encender dentro de tu plan. Puedes empezar solo con la caja y sumar inventario, fiados o el asistente cuando quieras, o pasarte a otro plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cobran por cada usuario?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Todos los planes tienen usuarios ilimitados: tus cajeros, vendedores y tu contador entran cada uno con su usuario, sin costo extra. El precio cambia según los módulos y las sedes, no según cuántas personas trabajan contigo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hacen factura electrónica DIAN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Estamos terminando la conexión con un proveedor autorizado por la DIAN y te avisamos apenas esté lista. Mientras tanto, cada venta deja su comprobante, que puedes enviar por WhatsApp, y tus clientes pueden pedir su factura escaneando un código QR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué hace exactamente el asistente de WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Responde los mensajes que llegan al WhatsApp de tu negocio con lo que le enseñaste y con tu catálogo real: precios, existencias y estado de los pedidos. Cuando no sabe algo o el cliente pide hablar con alguien, te pasa la conversación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo probar antes de pagar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Tienes 14 días de prueba con todo incluido. Después eliges tu plan y pagas la mensualidad desde la misma plataforma."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si se me pasa la fecha de pago?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tienes 7 días de gracia con todo funcionando. Luego la cuenta queda en solo lectura hasta que pagues: puedes consultar, pero no registrar ventas. Tus datos no se borran."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Quién ve la información de mi negocio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo tu equipo, con el rol que le des: administrador, vendedor, contador o solo lectura. Cada empresa está separada de las demás, y los datos de tus clientes se guardan con su autorización, como pide la Ley 1581."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -294,6 +382,57 @@
         <p class="chip" style="right:-5%;top:12%;--d:-4s"><span class="chip__ico chip__ico--exito"><svg class="ico"><use href="#i-personas"/></svg></span>Anotó a Laura en tu CRM</p>
         <p class="chip" style="right:4%;bottom:-5%;--d:0s"><span class="chip__ico"><svg class="ico"><use href="#i-mensaje"/></svg></span>Te pasa el chat cuando hace falta</p>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== Cobros y comprobantes ===== -->
+  <section class="bloque bloque--pegado" id="cobros">
+    <div class="contenedor">
+      <div class="bloque__cabeza revela">
+        <p class="etiqueta">Cobros</p>
+        <h2 class="titulo titulo--2">Cobra sin tener<br /> que <em>perseguir</em></h2>
+        <p class="bloque__bajada">OptiLabs le recuerda a cada cliente lo que debe, le manda su comprobante y le deja pedir su factura solo. Tú no tienes que estar pendiente.</p>
+      </div>
+
+      <ul class="novedades">
+        <li class="novedad revela">
+          <div class="novedad__demo">
+            <div class="mini">
+              <p class="mini__titulo">WhatsApp <span>Recordatorio automático</span></p>
+              <p class="mini__globo">Hola, Laura. Te recordamos que tienes un saldo de <b>$59.800</b> en Tienda Demo, con vencimiento el viernes. Puedes abonar en la tienda o por Nequi.</p>
+              <p class="mini__fila"><span><i class="punto punto--exito"></i>Enviado</span><b>8:00 a. m.</b></p>
+            </div>
+          </div>
+          <h3>Recordatorios de cobro</h3>
+          <p>Antes de que venza un fiado, el cliente recibe un mensaje amable por WhatsApp. Cuando abona, el saldo se actualiza solo.</p>
+        </li>
+        <li class="novedad revela">
+          <div class="novedad__demo">
+            <div class="mini mini--qr">
+              <div class="qr" aria-hidden="true"></div>
+              <p class="mini__titulo">Pide tu factura</p>
+              <p class="mini__fila"><span>Venta</span><b>#1042</b></p>
+              <p class="mini__fila"><span>NIT o cédula</span><b>1.075.···</b></p>
+              <p class="mini__boton">Enviar mis datos</p>
+            </div>
+          </div>
+          <h3>Autofactura con QR</h3>
+          <p>El cliente escanea el código de su comprobante y deja sus datos para la factura desde el celular. Sin filas, sin dictar el NIT en la caja.</p>
+        </li>
+        <li class="novedad revela">
+          <div class="novedad__demo">
+            <div class="mini">
+              <p class="mini__titulo">Comprobante <span>Venta #1042</span></p>
+              <p class="mini__fila"><span>Jean clásico × 1</span><b>$89.900</b></p>
+              <p class="mini__fila"><span>Camiseta básica × 2</span><b>$59.800</b></p>
+              <p class="mini__fila"><span>Total</span><b>$149.700</b></p>
+              <p class="mini__boton mini__boton--wa">Enviar por WhatsApp</p>
+            </div>
+          </div>
+          <h3>Comprobante por WhatsApp</h3>
+          <p>Con un toque, el cliente recibe el detalle de su compra en el celular. Menos papel y un cliente que vuelve a escribirte.</p>
+        </li>
+      </ul>
     </div>
   </section>
 

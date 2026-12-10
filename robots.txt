@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://optilabs.com.co/sitemap.xml

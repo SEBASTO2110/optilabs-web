@@ -636,7 +636,7 @@ ul, ol { padding: 0; list-style: none; }
 .equipo__lista--no .ico { color: #c0605a; transform: rotate(45deg); }
 
 /* Planes -------------------------------------------------------------------- */
-.planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 1080px; margin: 70px auto 0; }
+.planes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 1240px; margin: 70px auto 0; }
 .plan { display: flex; flex-direction: column; align-items: flex-start; padding: 34px; border: 1px solid var(--oscuro-borde); border-radius: 30px; background: var(--oscuro-tarjeta); }
 .plan .precio__nombre { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: var(--oscuro-suave); }
 .plan--destacado {
@@ -765,6 +765,8 @@ ul, ol { padding: 0; list-style: none; }
   .colombia__escena { display: block; min-height: 0; }
   .colombia__sellos { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 640px; margin: 44px auto 0; }
   .sello { position: static; animation: none; font-size: 14px; padding: 10px 16px; }
+  /* Cuatro planes no caben a lo ancho: dos por fila. */
+  .planes { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
 }
 
 @media (max-width: 960px) {

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guía de primeros pasos · OptiLabs</title>
+<meta name="description" content="De crear la cuenta a la primera venta: lo mínimo para empezar a usar OptiLabs hoy mismo." />
+<link rel="canonical" href="https://optilabs.com.co/manuales/primeros-pasos/" />
+<meta name="theme-color" content="#F2F3F1" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_CO" />
+<meta property="og:site_name" content="OptiLabs" />
+<meta property="og:url" content="https://optilabs.com.co/manuales/primeros-pasos/" />
+<meta property="og:title" content="Guía de primeros pasos · OptiLabs" />
+<meta property="og:description" content="De crear la cuenta a la primera venta: lo mínimo para empezar a usar OptiLabs hoy mismo." />
+<meta property="og:image" content="https://optilabs.com.co/compartir.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/jpeg" href="../../Logo-OptiLabs.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../manuales/manuales.css" />
+</head>
+<body>
+<a href="#contenido" class="salto">Saltar al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-libro" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h5"/></symbol>
+  <symbol id="i-derecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav__barra">
+    <a href="../../" class="nav__marca">
+      <img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" />
+      <span>OptiLabs</span>
+    </a>
+    <nav class="nav__enlaces" aria-label="Principal">
+      <a href="../../#como-funciona">Cómo funciona</a>
+      <a href="../../#modulos">Módulos</a>
+      <a href="../../#precio">Planes</a>
+      <a href="../../manuales/" aria-current="true">Manuales</a>
+      <a href="../../#preguntas">Preguntas</a>
+    </nav>
+    <div class="nav__acciones">
+      <a href="https://optilabs-plataforma.vercel.app/login" class="nav__entrar">Entrar</a>
+      <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--blanco boton--chico" target="_blank" rel="noopener">Agenda una demo</a>
+      <button class="nav__menu" id="navMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMovil">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__movil" id="navMovil" aria-label="Menú">
+    <a href="../../#como-funciona">Cómo funciona</a>
+    <a href="../../#modulos">Módulos</a>
+    <a href="../../#precio">Planes</a>
+    <a href="../../manuales/">Manuales</a>
+    <a href="../../#preguntas">Preguntas</a>
+    <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+    <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--petroleo nav__movil-boton" target="_blank" rel="noopener">Agenda una demo</a>
+  </nav>
+</header>
+
+<main id="contenido" class="lector contenedor">
+  <aside class="temas">
+    <a href="../" class="temas__volver">Todos los manuales</a>
+    <details class="temas__caja" id="temas" open>
+      <summary><span>Temas</span><span class="temas__actual" id="temaActual"></span><svg class="ico" aria-hidden="true"><use href="#i-abajo"/></svg></summary>
+      <nav aria-label="Temas de este documento">
+        <label class="temas__buscar"><span class="oculto">Buscar en los temas</span><input type="search" id="buscarTema" placeholder="Buscar en esta guía" autocomplete="off" /></label>
+        <ol id="listaTemas">
+        <li><a href="#cuenta"><span>1</span>Pide tu cuenta</a></li>
+        <li><a href="#datos"><span>2</span>Completa los datos del negocio</a></li>
+        <li><a href="#productos"><span>3</span>Carga tus productos</a></li>
+        <li><a href="#existencias"><span>4</span>Escribe cuánto tienes</a></li>
+        <li><a href="#equipo"><span>5</span>Invita a tu equipo</a></li>
+        <li><a href="#venta"><span>6</span>Haz tu primera venta</a></li>
+        <li><a href="#cierre"><span>7</span>Cierra el día</a></li>
+        </ol>
+        <p class="temas__nada" id="sinTemas" hidden>Ningún tema tiene esa palabra.</p>
+      </nav>
+    </details>
+  </aside>
+
+  <article class="documento">
+    <header class="documento__cabeza">
+      <p class="manual__tipo">Para el dueño que apenas empieza</p>
+      <h1>Guía de primeros pasos</h1>
+      <p class="documento__desc">De crear la cuenta a la primera venta: lo mínimo para empezar a usar OptiLabs hoy mismo.</p>
+      <p class="manual__datos"><span>7 temas</span><span>9 páginas</span><a href="../pdf/optilabs-guia-primeros-pasos.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-bajar"/></svg>Descargar PDF · 0,9 MB</a></p>
+      <p class="solo-impreso documento__sello">optilabs.com.co/manuales · Diciembre de 2026</p>
+    </header>
+    <nav class="solo-impreso indice-impreso" aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#cuenta"><span>1</span><b>Pide tu cuenta</b> El registro y la aprobación.</a></li><li><a href="#datos"><span>2</span><b>Completa los datos del negocio</b> Lo que sale en tus recibos.</a></li><li><a href="#productos"><span>3</span><b>Carga tus productos</b> Uno por uno o desde Excel.</a></li><li><a href="#existencias"><span>4</span><b>Escribe cuánto tienes</b> El inventario inicial.</a></li><li><a href="#equipo"><span>5</span><b>Invita a tu equipo</b> Un usuario por persona, sin costo extra.</a></li><li><a href="#venta"><span>6</span><b>Haz tu primera venta</b> Abrir turno, cobrar y entregar el comprobante.</a></li><li><a href="#cierre"><span>7</span><b>Cierra el día</b> Contar la caja y ver cómo te fue.</a></li></ol></nav>
+
+    <section class="tema" id="cuenta">
+      <p class="tema__num">Tema 1</p>
+      <h2>Pide tu cuenta</h2>
+      <p class="tema__resumen">El registro y la aprobación.</p>
+<ol class="pasos-lista">
+  <li>En la página de entrada toca <b>Crea tu cuenta</b>.</li>
+  <li>Escribe tus datos y los del negocio. Elige el tipo de negocio que más se parezca: con eso llega configurado.</li>
+  <li>Abre el correo que te enviamos y crea tu contraseña.</li>
+  <li>Espera la aprobación. Revisamos los datos y quedas como administrador, con 14 días de prueba.</li>
+</ol>
+<figure class="captura"><a href="../img/registro.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/registro.webp" alt="El formulario para pedir la cuenta." width="980" height="1092" loading="lazy" /></a><figcaption>El formulario para pedir la cuenta.</figcaption></figure>
+<p class="aviso">¿Te invitaron a un equipo que ya usa OptiLabs? No crees una cuenta: abre la invitación de tu correo.</p>
+    </section>
+
+    <section class="tema" id="datos">
+      <p class="tema__num">Tema 2</p>
+      <h2>Completa los datos del negocio</h2>
+      <p class="tema__resumen">Lo que sale en tus recibos.</p>
+<p>En <b>Inicio</b> hay una lista de pasos con lo que falta. Empieza por <b>Ajustes › Mi empresa</b>: logo, nombre, NIT, si cobras IVA y dirección.</p>
+<figure class="captura"><a href="../img/empresa.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/empresa.webp" alt="Ten el RUT a la mano: de ahí salen casi todos los datos." width="1400" height="1008" loading="lazy" /></a><figcaption>Ten el RUT a la mano: de ahí salen casi todos los datos.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="productos">
+      <p class="tema__num">Tema 3</p>
+      <h2>Carga tus productos</h2>
+      <p class="tema__resumen">Uno por uno o desde Excel.</p>
+<p>Si son pocos, créalos en <b>Productos › Catálogo › Nuevo producto</b>. Bastan SKU, nombre, precio con impuesto incluido e impuesto.</p>
+<p>Si ya los tienes en una hoja de cálculo, usa <b>Ajustes › Importar</b>: descarga la plantilla, copia tus datos, sube el archivo y revisa antes de cargar.</p>
+<figure class="captura"><a href="../img/importar-revisar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/importar-revisar.webp" alt="La revisión muestra qué se crea y qué tiene error, antes de guardar." width="1400" height="784" loading="lazy" /></a><figcaption>La revisión muestra qué se crea y qué tiene error, antes de guardar.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="existencias">
+      <p class="tema__num">Tema 4 <span>Módulo Inventario</span></p>
+      <h2>Escribe cuánto tienes</h2>
+      <p class="tema__resumen">El inventario inicial.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Productos › Inventario › Conteo y mínimos</b>.</li>
+  <li>Escribe lo que hay en <b>Contado</b>.</li>
+  <li>Pon un <b>Mínimo</b> a lo que no se puede acabar y guarda.</li>
+</ol>
+<figure class="captura"><a href="../img/conteo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/conteo.webp" alt="El conteo inicial. Lo que dejes vacío no cambia." width="1400" height="784" loading="lazy" /></a><figcaption>El conteo inicial. Lo que dejes vacío no cambia.</figcaption></figure>
+<p class="aviso">No tienes que contar todo el primer día. Empieza por lo que más vendes.</p>
+    </section>
+
+    <section class="tema" id="equipo">
+      <p class="tema__num">Tema 5</p>
+      <h2>Invita a tu equipo</h2>
+      <p class="tema__resumen">Un usuario por persona, sin costo extra.</p>
+<p>En <b>Ajustes › Equipo</b> escribe el correo de cada persona y elige su rol. A quien atiende la caja dale <b>Vendedor</b>; a tu contador, <b>Contador</b>.</p>
+<figure class="captura"><a href="../img/equipo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/equipo.webp" alt="Los roles y qué puede hacer cada uno." width="1400" height="1008" loading="lazy" /></a><figcaption>Los roles y qué puede hacer cada uno.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="venta">
+      <p class="tema__num">Tema 6 <span>Módulo Ventas / POS</span></p>
+      <h2>Haz tu primera venta</h2>
+      <p class="tema__resumen">Abrir turno, cobrar y entregar el comprobante.</p>
+<ol class="pasos-lista">
+  <li>En <b>Vender › Turnos de caja</b>, escribe la base en efectivo y abre el turno.</li>
+  <li>En <b>Vender › Caja</b>, busca o escanea el producto.</li>
+  <li>Elige el medio de pago y toca <b>Cobrar</b>.</li>
+  <li>Envía el comprobante por WhatsApp o imprímelo.</li>
+</ol>
+<figure class="captura"><a href="../img/caja-venta.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/caja-venta.webp" alt="La caja con una venta lista para cobrar." width="1400" height="1092" loading="lazy" /></a><figcaption>La caja con una venta lista para cobrar.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="cierre">
+      <p class="tema__num">Tema 7 <span>Módulo Ventas / POS</span></p>
+      <h2>Cierra el día</h2>
+      <p class="tema__resumen">Contar la caja y ver cómo te fue.</p>
+<ol class="pasos-lista">
+  <li>Desde la Caja toca <b>Ver o cerrar turno</b>.</li>
+  <li>Cuenta el efectivo, escríbelo en <b>Contado</b> y mira la diferencia.</li>
+  <li>Cierra el turno y revisa el <b>Resumen del día</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/turno-cerrar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/turno-cerrar.webp" alt="El cierre muestra si falta o sobra dinero." width="1400" height="840" loading="lazy" /></a><figcaption>El cierre muestra si falta o sobra dinero.</figcaption></figure>
+<p>Con esto ya estás operando. Cuando quieras fiar, cotizar, vender en línea o conectar WhatsApp, sigue con el <a href="../administrador/">manual del administrador</a>.</p>
+    </section>
+  </article>
+</main>
+
+<div class="oscuro oscuro--pie" data-tema="oscuro">
+  <footer class="pie">
+    <div class="contenedor pie__arriba">
+      <div class="pie__marca">
+        <a href="../../" class="nav__marca"><img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" /><span>OptiLabs</span></a>
+        <p>El sistema que pone tu negocio en orden.</p>
+      </div>
+      <nav class="pie__columna" aria-label="Manuales">
+        <a href="../../manuales/primeros-pasos/">Primeros pasos</a>
+        <a href="../../manuales/administrador/">Administrador</a>
+        <a href="../../manuales/vendedor/">Vendedor</a>
+        <a href="../../manuales/contador/">Contador</a>
+        <a href="../../manuales/consulta/">Solo consulta</a>
+      </nav>
+      <div class="pie__columna">
+        <a href="https://wa.me/573022987677?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20OptiLabs." target="_blank" rel="noopener">+57 302 298 7677</a>
+        <a href="mailto:optilabs.col@gmail.com">optilabs.col@gmail.com</a>
+        <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+      </div>
+      <div class="pie__columna">
+        <a href="https://www.instagram.com/optilabs.col/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@optilabs4" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="contenedor pie__abajo">
+      <span>© <span id="anio">2026</span> OptiLabs. Todos los derechos reservados.</span>
+      <span>Hecho en Colombia</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../../script.js"></script>
+<script src="../../manuales/manuales.js"></script>
+</body>
+</html>

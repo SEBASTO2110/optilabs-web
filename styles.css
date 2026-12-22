@@ -194,6 +194,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .nav__marca img { width: 30px; height: 30px; border-radius: 50%; }
 .nav__enlaces { display: flex; gap: 30px; margin: 0 auto; font-size: 14.5px; font-weight: 500; }
+.nav__enlaces a { white-space: nowrap; }
 .nav__enlaces a, .nav__entrar { opacity: 0.75; transition: opacity 0.2s ease; }
 .nav__enlaces a:hover, .nav__entrar:hover { opacity: 1; }
 .nav__acciones { display: flex; align-items: center; gap: 18px; }
@@ -762,6 +763,7 @@ ul, ol { padding: 0; list-style: none; }
 
 /* Los sellos de Colombia dejan de flotar alrededor del texto y se ordenan debajo. */
 @media (max-width: 1080px) {
+  .nav__enlaces { gap: 18px; }
   .colombia__escena { display: block; min-height: 0; }
   .colombia__sellos { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 640px; margin: 44px auto 0; }
   .sello { position: static; animation: none; font-size: 14px; padding: 10px 16px; }

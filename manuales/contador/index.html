@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Manual del contador · OptiLabs</title>
+<meta name="description" content="Libros de ventas y compras, cartera, comisiones, horas extra y reportes, listos para Excel." />
+<link rel="canonical" href="https://optilabs.com.co/manuales/contador/" />
+<meta name="theme-color" content="#F2F3F1" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_CO" />
+<meta property="og:site_name" content="OptiLabs" />
+<meta property="og:url" content="https://optilabs.com.co/manuales/contador/" />
+<meta property="og:title" content="Manual del contador · OptiLabs" />
+<meta property="og:description" content="Libros de ventas y compras, cartera, comisiones, horas extra y reportes, listos para Excel." />
+<meta property="og:image" content="https://optilabs.com.co/compartir.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/jpeg" href="../../Logo-OptiLabs.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../manuales/manuales.css" />
+</head>
+<body>
+<a href="#contenido" class="salto">Saltar al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-libro" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h5"/></symbol>
+  <symbol id="i-derecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav__barra">
+    <a href="../../" class="nav__marca">
+      <img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" />
+      <span>OptiLabs</span>
+    </a>
+    <nav class="nav__enlaces" aria-label="Principal">
+      <a href="../../#como-funciona">Cómo funciona</a>
+      <a href="../../#modulos">Módulos</a>
+      <a href="../../#precio">Planes</a>
+      <a href="../../manuales/" aria-current="true">Manuales</a>
+      <a href="../../#preguntas">Preguntas</a>
+    </nav>
+    <div class="nav__acciones">
+      <a href="https://optilabs-plataforma.vercel.app/login" class="nav__entrar">Entrar</a>
+      <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--blanco boton--chico" target="_blank" rel="noopener">Agenda una demo</a>
+      <button class="nav__menu" id="navMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMovil">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__movil" id="navMovil" aria-label="Menú">
+    <a href="../../#como-funciona">Cómo funciona</a>
+    <a href="../../#modulos">Módulos</a>
+    <a href="../../#precio">Planes</a>
+    <a href="../../manuales/">Manuales</a>
+    <a href="../../#preguntas">Preguntas</a>
+    <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+    <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--petroleo nav__movil-boton" target="_blank" rel="noopener">Agenda una demo</a>
+  </nav>
+</header>
+
+<main id="contenido" class="lector contenedor">
+  <aside class="temas">
+    <a href="../" class="temas__volver">Todos los manuales</a>
+    <details class="temas__caja" id="temas" open>
+      <summary><span>Temas</span><span class="temas__actual" id="temaActual"></span><svg class="ico" aria-hidden="true"><use href="#i-abajo"/></svg></summary>
+      <nav aria-label="Temas de este documento">
+        <label class="temas__buscar"><span class="oculto">Buscar en los temas</span><input type="search" id="buscarTema" placeholder="Buscar en este manual" autocomplete="off" /></label>
+        <ol id="listaTemas">
+        <li><a href="#entrar"><span>1</span>Entrar y moverte por la plataforma</a></li>
+        <li><a href="#archivos"><span>2</span>Archivos para el contador</a></li>
+        <li><a href="#reportes"><span>3</span>Reportes</a></li>
+        <li><a href="#ventas"><span>4</span>Revisar ventas y turnos de caja</a></li>
+        <li><a href="#cartera"><span>5</span>Fiados y abonos</a></li>
+        <li><a href="#compras"><span>6</span>Compras y cuentas por pagar</a></li>
+        <li><a href="#comisiones"><span>7</span>Comisiones</a></li>
+        <li><a href="#personal"><span>8</span>Horas extra y cierre del periodo</a></li>
+        <li><a href="#ayuda"><span>9</span>Problemas frecuentes</a></li>
+        </ol>
+        <p class="temas__nada" id="sinTemas" hidden>Ningún tema tiene esa palabra.</p>
+      </nav>
+    </details>
+  </aside>
+
+  <article class="documento">
+    <header class="documento__cabeza">
+      <p class="manual__tipo">Para el contador, interno o externo</p>
+      <h1>Manual del contador</h1>
+      <p class="documento__desc">Libros de ventas y compras, cartera, comisiones, horas extra y reportes, listos para Excel.</p>
+      <p class="manual__datos"><span>9 temas</span><span>14 páginas</span><a href="../pdf/optilabs-manual-contador.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-bajar"/></svg>Descargar PDF · 1,4 MB</a></p>
+      <p class="solo-impreso documento__sello">optilabs.com.co/manuales · Diciembre de 2026</p>
+    </header>
+    <nav class="solo-impreso indice-impreso" aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#entrar"><span>1</span><b>Entrar y moverte por la plataforma</b> Tu usuario, el menú y la búsqueda de secciones.</a></li><li><a href="#archivos"><span>2</span><b>Archivos para el contador</b> Los libros de ventas y compras, y los saldos.</a></li><li><a href="#reportes"><span>3</span><b>Reportes</b> Ventas, productos y medios de pago por periodo.</a></li><li><a href="#ventas"><span>4</span><b>Revisar ventas y turnos de caja</b> Consultar, sin modificar.</a></li><li><a href="#cartera"><span>5</span><b>Fiados y abonos</b> Vender a crédito, recibir pagos y cobrar.</a></li><li><a href="#compras"><span>6</span><b>Compras y cuentas por pagar</b> Qué se compró y cuánto se debe.</a></li><li><a href="#comisiones"><span>7</span><b>Comisiones</b> Cuánto ganan los referidores y cómo pagarles.</a></li><li><a href="#personal"><span>8</span><b>Horas extra y cierre del periodo</b> Revisar los recargos y dejar la quincena lista.</a></li><li><a href="#ayuda"><span>9</span><b>Problemas frecuentes</b> Qué hacer cuando algo no sale.</a></li></ol></nav>
+
+    <section class="tema" id="entrar">
+      <p class="tema__num">Tema 1</p>
+      <h2>Entrar y moverte por la plataforma</h2>
+      <p class="tema__resumen">Tu usuario, el menú y la búsqueda de secciones.</p>
+<p>OptiLabs funciona en el navegador del computador, la tablet o el celular. No se instala nada. Cada persona entra con su propio correo y contraseña.</p>
+<ol class="pasos-lista">
+  <li>Abre la invitación que te llegó al correo y crea tu contraseña, de mínimo 8 caracteres. El enlace dura 24 horas.</li>
+  <li>Entra desde optilabs.com.co con el botón <b>Entrar</b>. Escribe tu correo y tu contraseña.</li>
+  <li>Si olvidaste la contraseña o se venció la invitación, toca <b>¿Olvidaste tu contraseña o se venció tu invitación?</b> y pide un enlace nuevo.</li>
+</ol>
+<figure class="captura"><a href="../img/inicio-contador.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/inicio-contador.webp" alt="La pantalla de inicio con el rol Contador." width="1736" height="1092" loading="lazy" /></a><figcaption>La pantalla de inicio con el rol Contador.</figcaption></figure>
+<h3>Qué hay en la pantalla</h3>
+<dl class="campos">
+  <div><dt>Menú</dt><dd>A la izquierda en el computador. En el celular, los accesos más usados quedan abajo y el resto está en <b>Más</b>.</dd></div>
+  <div><dt>Buscar sección</dt><dd>Escribe parte del nombre, o presiona Ctrl + K, para llegar sin recorrer el menú.</dd></div>
+  <div><dt>Campana</dt><dd>Los avisos que te tocan a ti. El número dice cuántos no has leído.</dd></div>
+  <div><dt>Tu correo</dt><dd>Abajo del menú. Tócalo para cambiar la contraseña.</dd></div>
+  <div><dt>Salir</dt><dd>Cierra tu sesión. Úsalo siempre en un computador compartido.</dd></div>
+</dl>
+<p class="aviso">Como contador consultas todo lo financiero, pero no vendes. El menú solo muestra las secciones que tu rol puede abrir y los módulos que la empresa tiene encendidos. Si te falta una, pídesela al administrador.</p>
+    </section>
+
+    <section class="tema" id="archivos">
+      <p class="tema__num">Tema 2</p>
+      <h2>Archivos para el contador</h2>
+      <p class="tema__resumen">Los libros de ventas y compras, y los saldos.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Finanzas › Para el contador</b>.</li>
+  <li>Elige <b>Desde</b> y <b>Hasta</b>, y toca <b>Cambiar periodo</b>.</li>
+  <li>Descarga cada archivo con <b>Descargar CSV</b>. Abre directo en Excel.</li>
+</ol>
+<figure class="captura"><a href="../img/contador.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/contador.webp" alt="Los cuatro archivos y el periodo elegido." width="1400" height="784" loading="lazy" /></a><figcaption>Los cuatro archivos y el periodo elegido.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Libro de ventas</dt><dd>Una fila por venta y tarifa (IVA, INC, exento, excluido), con cliente, documento y DV. Al final, los totales sin las anuladas.</dd></div>
+  <div><dt>Libro de compras</dt><dd>Las compras recibidas por tarifa, con la factura del proveedor y su NIT. Al final, el IVA descontable. Necesita el módulo Compras.</dd></div>
+  <div><dt>Cuentas por cobrar</dt><dd>Lo que deben los clientes hoy, con días vencidos. Necesita Cartera.</dd></div>
+  <div><dt>Cuentas por pagar</dt><dd>Lo que se debe a proveedores hoy. Necesita Compras.</dd></div>
+</dl>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Son un apoyo para la contabilidad. No reemplazan la factura electrónica ni los reportes a la DIAN.</p>
+    </section>
+
+    <section class="tema" id="reportes">
+      <p class="tema__num">Tema 3 <span>Módulo Reportes</span></p>
+      <h2>Reportes</h2>
+      <p class="tema__resumen">Ventas, productos y medios de pago por periodo.</p>
+<p>Elige <b>Hoy</b>, <b>7 días</b>, <b>30 días</b>, <b>Este mes</b>, <b>Mes anterior</b> o tus propias fechas. Todo se compara con el periodo anterior de igual duración.</p>
+<figure class="captura"><a href="../img/reportes.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/reportes.webp" alt="Los últimos 30 días comparados con los 30 anteriores." width="1400" height="1092" loading="lazy" /></a><figcaption>Los últimos 30 días comparados con los 30 anteriores.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Ventas netas</dt><dd>Lo vendido sin contar las ventas anuladas.</dd></div>
+  <div><dt>Ticket promedio</dt><dd>Ventas netas dividido por número de ventas: cuánto gasta cada compra.</dd></div>
+  <div><dt>Clientes</dt><dd>Cuántas personas distintas compraron y cuántas son nuevas.</dd></div>
+  <div><dt>Productos más vendidos</dt><dd>Lo que más sale en el periodo.</dd></div>
+  <div><dt>Métodos de pago</dt><dd>Cuánto entró por cada medio.</dd></div>
+</dl>
+<p class="aviso"><b>Exportar ventas (CSV)</b> descarga las ventas del periodo. El archivo abre directo en Excel.</p>
+    </section>
+
+    <section class="tema" id="ventas">
+      <p class="tema__num">Tema 4 <span>Módulo Ventas / POS</span></p>
+      <h2>Revisar ventas y turnos de caja</h2>
+      <p class="tema__resumen">Consultar, sin modificar.</p>
+<p><b>Vender › Ventas</b> muestra cada día con el total por medio de pago. Abre una venta para ver su desglose de IVA por tarifa. Las anuladas aparecen, pero no suman.</p>
+<figure class="captura"><a href="../img/ventas.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/ventas.webp" alt="Ventas del día." width="1400" height="784" loading="lazy" /></a><figcaption>Ventas del día.</figcaption></figure>
+<p><b>Vender › Turnos de caja</b> guarda el arqueo de cada turno cerrado: lo esperado, lo contado y la diferencia.</p>
+<h3>Solicitudes de factura</h3>
+<p>En <b>Ventas › Solicitudes de factura</b> están los clientes que dejaron sus datos desde el comprobante.</p>
+<ol class="pasos-lista">
+  <li>Haz la factura en tu programa de facturación.</li>
+  <li>Toca <b>Marcar atendida</b>.</li>
+  <li>Si faltaban datos en su ficha, toca <b>Guardar en Clientes</b>.</li>
+</ol>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Desde esta pantalla no se envía nada a la DIAN. La factura electrónica en OptiLabs llega muy pronto.</p>
+    </section>
+
+    <section class="tema" id="cartera">
+      <p class="tema__num">Tema 5 <span>Módulo Cartera</span></p>
+      <h2>Fiados y abonos</h2>
+      <p class="tema__resumen">Vender a crédito, recibir pagos y cobrar.</p>
+<h3>Ver quién debe</h3>
+<p><b>Finanzas › Cartera</b> muestra el total por cobrar, lo vencido y a cada cliente con sus días de mora. <b>Por edades</b> separa la deuda según qué tan atrasada está.</p>
+<figure class="captura"><a href="../img/cartera.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cartera.webp" alt="Cartera: por cobrar, vencido y edades." width="1400" height="1008" loading="lazy" /></a><figcaption>Cartera: por cobrar, vencido y edades.</figcaption></figure>
+<h3>Recibir un abono</h3>
+<ol class="pasos-lista">
+  <li>Abre al cliente desde Cartera.</li>
+  <li>Escribe el <b>Valor</b> y elige con qué <b>Pagó</b>.</li>
+  <li>En <b>Aplicar a</b> deja <b>Las que vencen primero</b>, o elige una venta en particular.</li>
+  <li>Toca <b>Registrar abono</b>. Queda un recibo de caja numerado que puedes imprimir.</li>
+</ol>
+<figure class="captura"><a href="../img/cartera-cliente.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cartera-cliente.webp" alt="La cuenta de un cliente: deuda, cupo, ventas pendientes y abonos." width="1400" height="1092" loading="lazy" /></a><figcaption>La cuenta de un cliente: deuda, cupo, ventas pendientes y abonos.</figcaption></figure>
+<p><b>Recordar por WhatsApp</b> abre el chat con el saldo escrito. <b>Imprimir</b> saca el estado de cuenta.</p>
+<h3>Cupo, plazo y bloqueo</h3>
+<dl class="campos">
+  <div><dt>Cupo (COP)</dt><dd>Lo máximo que puede deber ese cliente. 0 es sin límite.</dd></div>
+  <div><dt>Plazo (días)</dt><dd>Cuántos días tiene para pagar. Reemplaza el plazo general.</dd></div>
+  <div><dt>Bloquear</dt><dd>No se le puede volver a fiar hasta que lo desbloquees. Sigue pudiendo pagar.</dd></div>
+</dl>
+<p>Se cambian en <b>Condiciones de crédito</b>, dentro de la cuenta del cliente.</p>
+<p class="aviso">Un abono mal registrado lo anula el administrador, con motivo.</p>
+    </section>
+
+    <section class="tema" id="compras">
+      <p class="tema__num">Tema 6 <span>Módulo Compras y proveedores</span></p>
+      <h2>Compras y cuentas por pagar</h2>
+      <p class="tema__resumen">Qué se compró y cuánto se debe.</p>
+<p><b>Productos › Compras</b> lista las órdenes y las compras recibidas. Al abrir una ves los productos, el IVA, el número de factura del proveedor y los pagos.</p>
+<figure class="captura"><a href="../img/por-pagar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/por-pagar.webp" alt="Lo que se debe a cada proveedor y cuándo vence." width="1400" height="644" loading="lazy" /></a><figcaption>Lo que se debe a cada proveedor y cuándo vence.</figcaption></figure>
+<p>En <b>Inventario › Qué pedir</b> puedes ver los productos en su mínimo, lo vendido en 30 días y el costo aproximado de reponerlos.</p>
+<p class="aviso">El contador consulta. Crear compras, recibirlas y registrar pagos es tarea del administrador.</p>
+    </section>
+
+    <section class="tema" id="comisiones">
+      <p class="tema__num">Tema 7 <span>Módulo Comisiones y referidos</span></p>
+      <h2>Comisiones</h2>
+      <p class="tema__resumen">Cuánto ganan los referidores y cómo pagarles.</p>
+<p>Cuando en la caja se escribe el código de un referidor, su comisión se calcula sola sobre lo que pagó el cliente, IVA incluido.</p>
+<figure class="captura"><a href="../img/comisiones.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/comisiones.webp" alt="Comisionistas con lo pendiente y lo ya pagado." width="1400" height="868" loading="lazy" /></a><figcaption>Comisionistas con lo pendiente y lo ya pagado.</figcaption></figure>
+<p class="aviso">Los comisionistas y sus porcentajes los crea el administrador.</p>
+<h3>Liquidar y pagar</h3>
+<ol class="pasos-lista">
+  <li>Abre al comisionista y revisa lo pendiente.</li>
+  <li>Elige la <b>Fecha de corte</b> y toca <b>Crear liquidación</b>.</li>
+  <li>Cuando le pagues, márcala como pagada con la referencia del pago.</li>
+</ol>
+<figure class="captura"><a href="../img/liquidar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/liquidar.webp" alt="Lo pendiente de un comisionista y la fecha de corte." width="1400" height="1008" loading="lazy" /></a><figcaption>Lo pendiente de un comisionista y la fecha de corte.</figcaption></figure>
+<p class="aviso">Si anulan una venta cuya comisión ya se pagó, el ajuste se descuenta en la siguiente liquidación.</p>
+    </section>
+
+    <section class="tema" id="personal">
+      <p class="tema__num">Tema 8 <span>Módulo Personal y turnos</span></p>
+      <h2>Horas extra y cierre del periodo</h2>
+      <p class="tema__resumen">Revisar los recargos y dejar la quincena lista.</p>
+<h3>Horas extra y recargos</h3>
+<p><b>Personal › Horas extra</b> clasifica lo confirmado: nocturno desde las 7 p. m., dominical y festivo, y extras. Los porcentajes siguen la ley colombiana según la fecha de cada turno.</p>
+<figure class="captura"><a href="../img/horas.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/horas.webp" alt="La quincena con las horas y el valor por persona." width="1400" height="1008" loading="lazy" /></a><figcaption>La quincena con las horas y el valor por persona.</figcaption></figure>
+<ol class="pasos-lista">
+  <li>Revisa que no queden turnos por confirmar. Sus horas no cuentan hasta que se confirmen.</li>
+  <li>Abre a una persona para ver el detalle por día.</li>
+  <li>Toca <b>Exportar a Excel</b> para llevarlo a la nómina.</li>
+  <li>Cuando termine el periodo, ciérralo desde esta misma pantalla.</li>
+</ol>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Al cerrar, los turnos de ese periodo ya no se pueden cambiar. Solo el administrador puede anular el último cierre.</p>
+<p class="aviso">El resultado es una pre-nómina: no incluye seguridad social, prestaciones ni la nómina electrónica.</p>
+    </section>
+
+    <section class="tema" id="ayuda">
+      <p class="tema__num">Tema 9</p>
+      <h2>Problemas frecuentes</h2>
+      <p class="tema__resumen">Qué hacer cuando algo no sale.</p>
+<dl class="campos">
+  <div><dt>El archivo se ve en una sola columna</dt><dd>Ábrelo con doble clic en Excel en español. Si usas otro programa, elige el punto y coma como separador.</dd></div>
+  <div><dt>Una venta no aparece en el libro</dt><dd>Revisa el periodo. Las ventas se ubican por fecha, en hora de Colombia.</dd></div>
+  <div><dt>No puedo cerrar la quincena</dt><dd>Hay turnos por confirmar o el periodo aún no termina. Los turnos los confirma el administrador.</dd></div>
+  <div><dt>Necesito corregir una venta</dt><dd>Solo el administrador la puede anular.</dd></div>
+</dl>
+<p class="aviso">¿Sigue igual? Escríbenos por WhatsApp al +57 302 298 7677 y cuéntanos qué estabas haciendo. Una captura de pantalla ayuda mucho.</p>
+    </section>
+  </article>
+</main>
+
+<div class="oscuro oscuro--pie" data-tema="oscuro">
+  <footer class="pie">
+    <div class="contenedor pie__arriba">
+      <div class="pie__marca">
+        <a href="../../" class="nav__marca"><img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" /><span>OptiLabs</span></a>
+        <p>El sistema que pone tu negocio en orden.</p>
+      </div>
+      <nav class="pie__columna" aria-label="Manuales">
+        <a href="../../manuales/primeros-pasos/">Primeros pasos</a>
+        <a href="../../manuales/administrador/">Administrador</a>
+        <a href="../../manuales/vendedor/">Vendedor</a>
+        <a href="../../manuales/contador/">Contador</a>
+        <a href="../../manuales/consulta/">Solo consulta</a>
+      </nav>
+      <div class="pie__columna">
+        <a href="https://wa.me/573022987677?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20OptiLabs." target="_blank" rel="noopener">+57 302 298 7677</a>
+        <a href="mailto:optilabs.col@gmail.com">optilabs.col@gmail.com</a>
+        <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+      </div>
+      <div class="pie__columna">
+        <a href="https://www.instagram.com/optilabs.col/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@optilabs4" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="contenedor pie__abajo">
+      <span>© <span id="anio">2026</span> OptiLabs. Todos los derechos reservados.</span>
+      <span>Hecho en Colombia</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../../script.js"></script>
+<script src="../../manuales/manuales.js"></script>
+</body>
+</html>

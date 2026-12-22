@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Manual del administrador · OptiLabs</title>
+<meta name="description" content="Todo OptiLabs: ajustes, equipo, catálogo, inventario, ventas, cobros, tienda, WhatsApp y reportes." />
+<link rel="canonical" href="https://optilabs.com.co/manuales/administrador/" />
+<meta name="theme-color" content="#F2F3F1" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_CO" />
+<meta property="og:site_name" content="OptiLabs" />
+<meta property="og:url" content="https://optilabs.com.co/manuales/administrador/" />
+<meta property="og:title" content="Manual del administrador · OptiLabs" />
+<meta property="og:description" content="Todo OptiLabs: ajustes, equipo, catálogo, inventario, ventas, cobros, tienda, WhatsApp y reportes." />
+<meta property="og:image" content="https://optilabs.com.co/compartir.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/jpeg" href="../../Logo-OptiLabs.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../manuales/manuales.css" />
+</head>
+<body>
+<a href="#contenido" class="salto">Saltar al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-libro" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h5"/></symbol>
+  <symbol id="i-derecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav__barra">
+    <a href="../../" class="nav__marca">
+      <img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" />
+      <span>OptiLabs</span>
+    </a>
+    <nav class="nav__enlaces" aria-label="Principal">
+      <a href="../../#como-funciona">Cómo funciona</a>
+      <a href="../../#modulos">Módulos</a>
+      <a href="../../#precio">Planes</a>
+      <a href="../../manuales/" aria-current="true">Manuales</a>
+      <a href="../../#preguntas">Preguntas</a>
+    </nav>
+    <div class="nav__acciones">
+      <a href="https://optilabs-plataforma.vercel.app/login" class="nav__entrar">Entrar</a>
+      <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--blanco boton--chico" target="_blank" rel="noopener">Agenda una demo</a>
+      <button class="nav__menu" id="navMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMovil">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav__movil" id="navMovil" aria-label="Menú">
+    <a href="../../#como-funciona">Cómo funciona</a>
+    <a href="../../#modulos">Módulos</a>
+    <a href="../../#precio">Planes</a>
+    <a href="../../manuales/">Manuales</a>
+    <a href="../../#preguntas">Preguntas</a>
+    <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+    <a href="https://wa.me/573022987677?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20OptiLabs%20para%20mi%20negocio." class="boton boton--petroleo nav__movil-boton" target="_blank" rel="noopener">Agenda una demo</a>
+  </nav>
+</header>
+
+<main id="contenido" class="lector contenedor">
+  <aside class="temas">
+    <a href="../" class="temas__volver">Todos los manuales</a>
+    <details class="temas__caja" id="temas" open>
+      <summary><span>Temas</span><span class="temas__actual" id="temaActual"></span><svg class="ico" aria-hidden="true"><use href="#i-abajo"/></svg></summary>
+      <nav aria-label="Temas de este documento">
+        <label class="temas__buscar"><span class="oculto">Buscar en los temas</span><input type="search" id="buscarTema" placeholder="Buscar en este manual" autocomplete="off" /></label>
+        <ol id="listaTemas">
+        <li><a href="#entrar"><span>1</span>Entrar y moverte por la plataforma</a></li>
+        <li><a href="#inicio"><span>2</span>Inicio y Resumen del día</a></li>
+        <li><a href="#empresa"><span>3</span>Datos de la empresa y sedes</a></li>
+        <li><a href="#equipo"><span>4</span>Invitar al equipo y dar roles</a></li>
+        <li><a href="#modulos"><span>5</span>Encender y ajustar módulos</a></li>
+        <li><a href="#productos"><span>6</span>Crear y editar productos</a></li>
+        <li><a href="#importar"><span>7</span>Traer productos y clientes desde Excel</a></li>
+        <li><a href="#inventario"><span>8</span>Inventario</a></li>
+        <li><a href="#compras"><span>9</span>Compras y proveedores</a></li>
+        <li><a href="#vender"><span>10</span>Cobrar una venta</a></li>
+        <li><a href="#turno"><span>11</span>Abrir y cerrar el turno de caja</a></li>
+        <li><a href="#comprobante"><span>12</span>Comprobantes, ventas del día y factura</a></li>
+        <li><a href="#cotizaciones"><span>13</span>Cotizaciones</a></li>
+        <li><a href="#cartera"><span>14</span>Fiados y abonos</a></li>
+        <li><a href="#crm"><span>15</span>Clientes y CRM</a></li>
+        <li><a href="#whatsapp"><span>16</span>WhatsApp y el asistente</a></li>
+        <li><a href="#tienda"><span>17</span>Abrir la tienda en línea</a></li>
+        <li><a href="#pedidos"><span>18</span>Pedidos de la tienda en línea</a></li>
+        <li><a href="#comisiones"><span>19</span>Comisiones</a></li>
+        <li><a href="#personal"><span>20</span>Personal, turnos y horas extra</a></li>
+        <li><a href="#reportes"><span>21</span>Reportes</a></li>
+        <li><a href="#archivos"><span>22</span>Archivos para el contador</a></li>
+        <li><a href="#plan"><span>23</span>Plan y pagos</a></li>
+        <li><a href="#ayuda"><span>24</span>Problemas frecuentes</a></li>
+        </ol>
+        <p class="temas__nada" id="sinTemas" hidden>Ningún tema tiene esa palabra.</p>
+      </nav>
+    </details>
+  </aside>
+
+  <article class="documento">
+    <header class="documento__cabeza">
+      <p class="manual__tipo">Para el dueño o la persona que administra el negocio</p>
+      <h1>Manual del administrador</h1>
+      <p class="documento__desc">Todo OptiLabs: ajustes, equipo, catálogo, inventario, ventas, cobros, tienda, WhatsApp y reportes.</p>
+      <p class="manual__datos"><span>24 temas</span><span>50 páginas</span><a href="../pdf/optilabs-manual-administrador.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-bajar"/></svg>Descargar PDF · 5,2 MB</a></p>
+      <p class="solo-impreso documento__sello">optilabs.com.co/manuales · Diciembre de 2026</p>
+    </header>
+    <nav class="solo-impreso indice-impreso" aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#entrar"><span>1</span><b>Entrar y moverte por la plataforma</b> Tu usuario, el menú y la búsqueda de secciones.</a></li><li><a href="#inicio"><span>2</span><b>Inicio y Resumen del día</b> Cómo va el negocio y qué hacer primero.</a></li><li><a href="#empresa"><span>3</span><b>Datos de la empresa y sedes</b> Lo que sale en recibos y cotizaciones.</a></li><li><a href="#equipo"><span>4</span><b>Invitar al equipo y dar roles</b> Usuarios ilimitados, cada uno con su acceso.</a></li><li><a href="#modulos"><span>5</span><b>Encender y ajustar módulos</b> Lo que usa tu negocio y cómo se comporta.</a></li><li><a href="#productos"><span>6</span><b>Crear y editar productos</b> Precio, impuesto, código de barras y variantes.</a></li><li><a href="#importar"><span>7</span><b>Traer productos y clientes desde Excel</b> La plantilla, la revisión y cómo deshacer.</a></li><li><a href="#inventario"><span>8</span><b>Inventario</b> Entradas, conteos, mínimos y qué pedir.</a></li><li><a href="#compras"><span>9</span><b>Compras y proveedores</b> Pedir, recibir y pagar.</a></li><li><a href="#vender"><span>10</span><b>Cobrar una venta</b> Productos, cliente, medio de pago y cambio.</a></li><li><a href="#turno"><span>11</span><b>Abrir y cerrar el turno de caja</b> La base, los movimientos de efectivo y el arqueo.</a></li><li><a href="#comprobante"><span>12</span><b>Comprobantes, ventas del día y factura</b> Enviar, imprimir, buscar una venta y anularla.</a></li><li><a href="#cotizaciones"><span>13</span><b>Cotizaciones</b> Armar, enviar y convertir en venta.</a></li><li><a href="#cartera"><span>14</span><b>Fiados y abonos</b> Vender a crédito, recibir pagos y cobrar.</a></li><li><a href="#crm"><span>15</span><b>Clientes y CRM</b> El embudo, la ficha de cada persona y las tareas.</a></li><li><a href="#whatsapp"><span>16</span><b>WhatsApp y el asistente</b> Conectarlo, enseñarle y atender los chats.</a></li><li><a href="#tienda"><span>17</span><b>Abrir la tienda en línea</b> Envíos, textos y productos publicados.</a></li><li><a href="#pedidos"><span>18</span><b>Pedidos de la tienda en línea</b> Confirmar, despachar y marcar la entrega.</a></li><li><a href="#comisiones"><span>19</span><b>Comisiones</b> Cuánto ganan los referidores y cómo pagarles.</a></li><li><a href="#personal"><span>20</span><b>Personal, turnos y horas extra</b> Programar, confirmar y cerrar la quincena.</a></li><li><a href="#reportes"><span>21</span><b>Reportes</b> Ventas, productos y medios de pago por periodo.</a></li><li><a href="#archivos"><span>22</span><b>Archivos para el contador</b> Los libros de ventas y compras, y los saldos.</a></li><li><a href="#plan"><span>23</span><b>Plan y pagos</b> La prueba, la mensualidad y qué pasa si se vence.</a></li><li><a href="#ayuda"><span>24</span><b>Problemas frecuentes</b> Qué hacer cuando algo no sale.</a></li></ol></nav>
+
+    <section class="tema" id="entrar">
+      <p class="tema__num">Tema 1</p>
+      <h2>Entrar y moverte por la plataforma</h2>
+      <p class="tema__resumen">Tu usuario, el menú y la búsqueda de secciones.</p>
+<p>OptiLabs funciona en el navegador del computador, la tablet o el celular. No se instala nada. Cada persona entra con su propio correo y contraseña.</p>
+<ol class="pasos-lista">
+  <li>Abre la invitación que te llegó al correo y crea tu contraseña, de mínimo 8 caracteres. El enlace dura 24 horas.</li>
+  <li>Entra desde optilabs.com.co con el botón <b>Entrar</b>. Escribe tu correo y tu contraseña.</li>
+  <li>Si olvidaste la contraseña o se venció la invitación, toca <b>¿Olvidaste tu contraseña o se venció tu invitación?</b> y pide un enlace nuevo.</li>
+</ol>
+<figure class="captura"><a href="../img/inicio-admin.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/inicio-admin.webp" alt="La pantalla de inicio con el rol Administrador." width="1736" height="1092" loading="lazy" /></a><figcaption>La pantalla de inicio con el rol Administrador.</figcaption></figure>
+<h3>Qué hay en la pantalla</h3>
+<dl class="campos">
+  <div><dt>Menú</dt><dd>A la izquierda en el computador. En el celular, los accesos más usados quedan abajo y el resto está en <b>Más</b>.</dd></div>
+  <div><dt>Buscar sección</dt><dd>Escribe parte del nombre, o presiona Ctrl + K, para llegar sin recorrer el menú.</dd></div>
+  <div><dt>Campana</dt><dd>Los avisos que te tocan a ti. El número dice cuántos no has leído.</dd></div>
+  <div><dt>Tu correo</dt><dd>Abajo del menú. Tócalo para cambiar la contraseña.</dd></div>
+  <div><dt>Salir</dt><dd>Cierra tu sesión. Úsalo siempre en un computador compartido.</dd></div>
+</dl>
+<p class="aviso">Como administrador ves todo. El menú solo muestra las secciones que tu rol puede abrir y los módulos que la empresa tiene encendidos. Si te falta una, pídesela al administrador.</p>
+    </section>
+
+    <section class="tema" id="inicio">
+      <p class="tema__num">Tema 2</p>
+      <h2>Inicio y Resumen del día</h2>
+      <p class="tema__resumen">Cómo va el negocio y qué hacer primero.</p>
+<p><b>Inicio</b> muestra lo vendido hoy comparado con ayer, los accesos rápidos y una lista corta llamada <b>Lo primero hoy</b>. Cada tarjeta lleva a la pantalla donde se resuelve.</p>
+<p><b>Resumen del día</b> convierte tus cifras en frases: qué hacer primero, qué pide atención y respuestas a preguntas como «¿Cómo voy hoy?» o «¿Quién me debe?».</p>
+<figure class="captura"><a href="../img/resumen.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/resumen.webp" alt="Resumen del día: tres acciones sugeridas, alertas y preguntas frecuentes." width="1400" height="1092" loading="lazy" /></a><figcaption>Resumen del día: tres acciones sugeridas, alertas y preguntas frecuentes.</figcaption></figure>
+<p class="aviso">El resumen se calcula con los datos del momento. Si vuelves a entrar después de una venta, las cifras ya cambiaron.</p>
+    </section>
+
+    <section class="tema" id="empresa">
+      <p class="tema__num">Tema 3</p>
+      <h2>Datos de la empresa y sedes</h2>
+      <p class="tema__resumen">Lo que sale en recibos y cotizaciones.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Ajustes › Mi empresa</b> con el RUT a la mano.</li>
+  <li>Sube el logo (PNG, JPG o WebP de hasta 1 MB).</li>
+  <li>Completa nombre comercial, razón social, tipo de persona y NIT. El dígito de verificación se calcula solo: compáralo con el RUT.</li>
+  <li>Indica si eres responsable de IVA y marca tus responsabilidades fiscales (casilla 53).</li>
+  <li>Completa dirección, municipio, teléfono y correo, y toca <b>Guardar datos</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/empresa.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/empresa.webp" alt="Mi empresa: identificación e impuestos." width="1400" height="1008" loading="lazy" /></a><figcaption>Mi empresa: identificación e impuestos.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Cómo llamas a tus clientes</dt><dd>Cambia la palabra en toda la plataforma. Un consultorio puede usar «Paciente» y «Pacientes».</dd></div>
+  <div><dt>No soy responsable de IVA</dt><dd>Tus documentos dejan de mostrar IVA. Confírmalo con tu contador.</dd></div>
+</dl>
+<h3>Sedes</h3>
+<p>Si tienes un solo local no hagas nada: ya existe una sede principal. Para agregar otra, entra a <b>Ajustes › Sedes</b>. Cuántas puedes tener depende de tu plan.</p>
+<figure class="captura"><a href="../img/sedes.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/sedes.webp" alt="Las sedes del negocio." width="1400" height="700" loading="lazy" /></a><figcaption>Las sedes del negocio.</figcaption></figure>
+<p class="aviso">El inventario se lleva para toda la empresa, no por sede.</p>
+    </section>
+
+    <section class="tema" id="equipo">
+      <p class="tema__num">Tema 4</p>
+      <h2>Invitar al equipo y dar roles</h2>
+      <p class="tema__resumen">Usuarios ilimitados, cada uno con su acceso.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Ajustes › Equipo</b>.</li>
+  <li>Escribe el correo de la persona y elige qué puede hacer.</li>
+  <li>Toca <b>Enviar invitación</b>. Le llega un correo para crear su contraseña; el enlace dura 24 horas.</li>
+</ol>
+<figure class="captura"><a href="../img/equipo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/equipo.webp" alt="El equipo y el formulario para invitar." width="1400" height="1008" loading="lazy" /></a><figcaption>El equipo y el formulario para invitar.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Administrador</dt><dd>Todo: ajustes, equipo, precios, anulaciones y pagos.</dd></div>
+  <div><dt>Vendedor</dt><dd>Cobra, cotiza, recibe abonos, atiende clientes y pedidos. No ve reportes ni cambia precios.</dd></div>
+  <div><dt>Contador</dt><dd>Consulta ventas, descarga libros, liquida comisiones, revisa cartera y horas extra. No vende.</dd></div>
+  <div><dt>Solo consulta</dt><dd>Ve reportes y listas. No cambia nada.</dd></div>
+</dl>
+<p><b>Reenviar</b> manda el correo otra vez. <b>Quitar</b> le cierra la entrada a la persona; sus ventas quedan guardadas.</p>
+<p class="aviso">No compartan contraseñas. No pagas por usuario, y con un usuario por persona sabes quién hizo cada venta.</p>
+    </section>
+
+    <section class="tema" id="modulos">
+      <p class="tema__num">Tema 5</p>
+      <h2>Encender y ajustar módulos</h2>
+      <p class="tema__resumen">Lo que usa tu negocio y cómo se comporta.</p>
+<p>En <b>Ajustes › Módulos</b> enciendes lo que vas a usar. Apagar un módulo lo quita del menú, pero no borra sus datos. Los que puedes encender dependen de tu plan.</p>
+<figure class="captura"><a href="../img/modulos.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/modulos.webp" alt="Los módulos con sus ajustes." width="1400" height="1008" loading="lazy" /></a><figcaption>Los módulos con sus ajustes.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Pedir el cliente en cada venta</dt><dd>La caja no cobra sin cliente.</dd></div>
+  <div><dt>Vender solo con turno de caja abierto</dt><dd>Obliga a abrir turno antes de cobrar.</dd></div>
+  <div><dt>Propina sugerida (%)</dt><dd>Para restaurantes y cafeterías. En 0 no aparece.</dd></div>
+  <div><dt>Pedir factura desde el comprobante</dt><dd>Agrega el código QR al recibo.</dd></div>
+  <div><dt>Vigencia de una cotización</dt><dd>Cuántos días vale el precio cotizado.</dd></div>
+  <div><dt>Plazo y cupo de crédito</dt><dd>Las condiciones generales para fiar.</dd></div>
+  <div><dt>No fiar a quien tiene cuentas vencidas</dt><dd>Rechaza la venta a crédito si el cliente está atrasado.</dd></div>
+</dl>
+<h3>Medios de pago</h3>
+<p>En <b>Ajustes › Medios de pago</b> ocultas los que no usas y agregas otros con su nombre. Solo los de tipo Efectivo dan cambio.</p>
+<figure class="captura"><a href="../img/medios.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/medios.webp" alt="Los medios que aparecen en la caja." width="1400" height="1092" loading="lazy" /></a><figcaption>Los medios que aparecen en la caja.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="productos">
+      <p class="tema__num">Tema 6</p>
+      <h2>Crear y editar productos</h2>
+      <p class="tema__resumen">Precio, impuesto, código de barras y variantes.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Productos › Catálogo</b> y toca <b>Nuevo producto</b>.</li>
+  <li>Elige qué es: producto, servicio o producto con variantes (tallas, colores).</li>
+  <li>Escribe el SKU, el nombre y el precio <b>con impuesto incluido</b>. Elige el impuesto.</li>
+  <li>Si usas lector, pon el cursor en <b>Código de barras</b> y escanea.</li>
+  <li>Toca <b>Guardar</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/producto-nuevo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/producto-nuevo.webp" alt="El formulario de producto." width="1400" height="1092" loading="lazy" /></a><figcaption>El formulario de producto.</figcaption></figure>
+<dl class="campos">
+  <div><dt>SKU</dt><dd>Tu código interno. No se repite: identifica el producto en la caja, el inventario y las importaciones.</dd></div>
+  <div><dt>Exento y Excluido</dt><dd>Los dos se venden sin IVA, pero se reportan distinto. Si dudas, pregúntale a tu contador.</dd></div>
+  <div><dt>Costo</dt><dd>Lo que te cuesta. El cliente no lo ve.</dd></div>
+  <div><dt>Se vuelve a comprar cada (días)</dt><dd>El CRM te recuerda contactar al cliente cuando se le debe estar acabando.</dd></div>
+  <div><dt>Activo</dt><dd>Si lo apagas, deja de aparecer en la caja sin borrar su historial.</dd></div>
+</dl>
+<h3>Datos propios de tu negocio</h3>
+<p>¿Necesitas registro INVIMA, marca o talla? Créalos en <b>Ajustes › Campos propios</b> y aparecerán en cada producto o cliente.</p>
+<figure class="captura"><a href="../img/campos.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/campos.webp" alt="Campos propios para productos y clientes." width="1400" height="1008" loading="lazy" /></a><figcaption>Campos propios para productos y clientes.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="importar">
+      <p class="tema__num">Tema 7</p>
+      <h2>Traer productos y clientes desde Excel</h2>
+      <p class="tema__resumen">La plantilla, la revisión y cómo deshacer.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Ajustes › Importar</b> y elige <b>Productos</b> o <b>Clientes</b>.</li>
+  <li>Descarga la plantilla y copia tus datos en sus columnas.</li>
+  <li>Elige si quieres <b>crear nuevos</b> o <b>actualizar los que ya tienes</b>. Actualizar cambia solo las columnas que traiga el archivo; sirve para subir precios.</li>
+  <li>Sube el archivo de Excel o CSV: máximo 5 MB y 5.000 filas. Toca <b>Subir y revisar</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/importar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/importar.webp" alt="Paso 1: la plantilla y el archivo." width="1400" height="1092" loading="lazy" /></a><figcaption>Paso 1: la plantilla y el archivo.</figcaption></figure>
+<p>Nada se guarda todavía. La revisión dice, fila por fila, qué se crea, qué se omite porque ya existe y qué tiene error.</p>
+<figure class="captura"><a href="../img/importar-revisar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/importar-revisar.webp" alt="Paso 2: tres productos nuevos, uno que ya existía y uno sin precio." width="1400" height="784" loading="lazy" /></a><figcaption>Paso 2: tres productos nuevos, uno que ya existía y uno sin precio.</figcaption></figure>
+<ol class="pasos-lista">
+  <li>Revisa <b>Con errores</b> y corrige esas filas en tu archivo, si quieres.</li>
+  <li>Toca <b>Cargar</b>. Las filas con error no se cargan.</li>
+</ol>
+<p class="aviso">Si algo salió mal, abre la carga y deshazla. Lo que ya tenga ventas no se borra.</p>
+    </section>
+
+    <section class="tema" id="inventario">
+      <p class="tema__num">Tema 8 <span>Módulo Inventario</span></p>
+      <h2>Inventario</h2>
+      <p class="tema__resumen">Entradas, conteos, mínimos y qué pedir.</p>
+<p>Las ventas descuentan solas. Tú registras lo que llega y, de vez en cuando, cuentas.</p>
+<figure class="captura"><a href="../img/inventario.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/inventario.webp" alt="Existencias, mínimos y estado de cada producto." width="1400" height="868" loading="lazy" /></a><figcaption>Existencias, mínimos y estado de cada producto.</figcaption></figure>
+<h3>Cargar el inventario inicial o hacer un conteo</h3>
+<ol class="pasos-lista">
+  <li>Toca <b>Conteo y mínimos</b>.</li>
+  <li>Escribe en <b>Contado</b> lo que hay en bodega. Solo cambian los productos donde escribas un número.</li>
+  <li>Define el <b>Mínimo</b> de cada uno: desde ahí te avisa que hay que pedir.</li>
+  <li>Guarda. La diferencia queda en el kárdex con su motivo.</li>
+</ol>
+<figure class="captura"><a href="../img/conteo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/conteo.webp" alt="Conteo físico y mínimos." width="1400" height="784" loading="lazy" /></a><figcaption>Conteo físico y mínimos.</figcaption></figure>
+<h3>Registrar mercancía que llega</h3>
+<ol class="pasos-lista">
+  <li>Toca <b>Registrar entrada</b>.</li>
+  <li>Agrega productos, cantidades y, si lo sabes, el costo unitario.</li>
+  <li>Elige el proveedor y escribe el número de su factura. Toca <b>Registrar entrada</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/entrada.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/entrada.webp" alt="Una entrada de dos productos." width="1400" height="644" loading="lazy" /></a><figcaption>Una entrada de dos productos.</figcaption></figure>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Si usas el módulo Compras, recibe la mercancía desde la compra. No la registres también como entrada, porque sumaría dos veces.</p>
+<h3>Saber qué pedir</h3>
+<p><b>Qué pedir</b> reúne lo que está en su mínimo y sugiere cantidades según lo vendido en 30 días. Con Compras activo, crea la orden al proveedor con un clic.</p>
+<figure class="captura"><a href="../img/reorden.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/reorden.webp" alt="La sugerencia de compra por proveedor." width="1400" height="772" loading="lazy" /></a><figcaption>La sugerencia de compra por proveedor.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="compras">
+      <p class="tema__num">Tema 9 <span>Módulo Compras y proveedores</span></p>
+      <h2>Compras y proveedores</h2>
+      <p class="tema__resumen">Pedir, recibir y pagar.</p>
+<ol class="pasos-lista">
+  <li>En <b>Productos › Compras › Proveedores</b> crea a cada proveedor con su NIT y su plazo de pago.</li>
+  <li>Toca <b>Nueva compra</b> y agrega productos con su <b>costo sin IVA</b> y la tarifa.</li>
+  <li>Elige el proveedor y toca <b>Guardar orden de compra</b>. Cuando se la pidas, marca <b>Ya se la pedí al proveedor</b>.</li>
+  <li>Cuando llegue, ábrela, escribe el número de factura y toca <b>Recibir y sumar al inventario</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/compra-nueva.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/compra-nueva.webp" alt="Una orden de compra. Si la mercancía ya llegó, marca la casilla y todo queda en un paso." width="1400" height="784" loading="lazy" /></a><figcaption>Una orden de compra. Si la mercancía ya llegó, marca la casilla y todo queda en un paso.</figcaption></figure>
+<p>Al recibirla suben las existencias y la factura queda en <b>Por pagar</b>, con vencimiento según el plazo del proveedor. Registra ahí cada pago, completo o por partes.</p>
+<figure class="captura"><a href="../img/por-pagar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/por-pagar.webp" alt="Cuentas por pagar por proveedor." width="1400" height="644" loading="lazy" /></a><figcaption>Cuentas por pagar por proveedor.</figcaption></figure>
+<p class="aviso">Una compra se puede anular mientras no la hayas recibido.</p>
+    </section>
+
+    <section class="tema" id="vender">
+      <p class="tema__num">Tema 10 <span>Módulo Ventas / POS</span></p>
+      <h2>Cobrar una venta</h2>
+      <p class="tema__resumen">Productos, cliente, medio de pago y cambio.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Vender › Caja</b>.</li>
+  <li>Escanea el código del producto, o escribe el nombre o el SKU y presiona Enter. Los más vendidos del mes también están a un toque.</li>
+  <li>Ajusta la cantidad con <b>−</b> y <b>+</b>, o escríbela.</li>
+  <li>Elige el cliente por nombre, cédula o celular. Si es nuevo, <b>+ Nuevo cliente</b> lo crea sin salir de la caja.</li>
+  <li>Toca el medio de pago. En efectivo, escribe lo <b>Recibido</b> y la caja calcula el cambio.</li>
+  <li>Toca <b>Cobrar</b>. Se abre el comprobante.</li>
+</ol>
+<figure class="captura"><a href="../img/caja-venta.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/caja-venta.webp" alt="Una venta lista para cobrar: tres productos, cliente y pago en efectivo." width="1400" height="1092" loading="lazy" /></a><figcaption>Una venta lista para cobrar: tres productos, cliente y pago en efectivo.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Base, IVA y Total</dt><dd>Los precios ya incluyen impuestos; aquí ves cuánto corresponde a cada parte.</dd></div>
+  <div><dt>Cliente</dt><dd>Opcional, salvo que fíes o que el administrador haya decidido pedirlo siempre. Con cliente, la compra queda en su historial.</dd></div>
+  <div><dt>Código de referido</dt><dd>Si alguien recomendó al cliente, escribe su código. Debe aparecer el nombre con un visto. Si no está registrado, la venta se guarda pero no genera comisión.</dd></div>
+  <div><dt>Quedan / Sin stock</dt><dd>La existencia de ese momento. La caja deja vender aunque diga «Sin stock»; el producto queda marcado para contar.</dd></div>
+</dl>
+<h3>Dividir el pago</h3>
+<p>Si pagan una parte en efectivo y otra con tarjeta, toca <b>Dividir el pago</b>. Escribe el valor de cada medio; el último toma lo que falta. Puedes usar hasta cinco.</p>
+<figure class="captura"><a href="../img/caja-dividido.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/caja-dividido.webp" alt="$ 40.000 en efectivo y el resto con otro medio." width="1400" height="784" loading="lazy" /></a><figcaption>$ 40.000 en efectivo y el resto con otro medio.</figcaption></figure>
+<h3>Desde el celular</h3>
+<p>La caja también funciona en el teléfono. El total queda siempre a la vista y te lleva al cobro.</p>
+<figure class="captura captura--vertical"><a href="../img/celular-caja.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/celular-caja.webp" alt="La caja en el celular." width="780" height="1600" loading="lazy" /></a><figcaption>La caja en el celular.</figcaption></figure>
+    </section>
+
+    <section class="tema" id="turno">
+      <p class="tema__num">Tema 11 <span>Módulo Ventas / POS</span></p>
+      <h2>Abrir y cerrar el turno de caja</h2>
+      <p class="tema__resumen">La base, los movimientos de efectivo y el arqueo.</p>
+<p>El turno responde una pregunta: ¿el efectivo que hay en la caja es el que debería haber? Cada cajero abre el suyo al empezar y lo cierra al terminar.</p>
+<h3>Abrir</h3>
+<ol class="pasos-lista">
+  <li>Entra a <b>Vender › Turnos de caja</b>.</li>
+  <li>Cuenta el efectivo con el que arrancas y escríbelo en <b>Base en efectivo</b>.</li>
+  <li>Toca <b>Abrir turno</b>. Desde ahí, tus ventas quedan en ese turno.</li>
+</ol>
+<figure class="captura"><a href="../img/turno-abrir.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/turno-abrir.webp" alt="La base es el dinero para dar cambio, no una venta." width="1400" height="672" loading="lazy" /></a><figcaption>La base es el dinero para dar cambio, no una venta.</figcaption></figure>
+<h3>Durante el turno</h3>
+<p>Si sacas o metes efectivo sin que sea una venta (pagarle a un proveedor, traer sencillo), regístralo en <b>Entradas y salidas de efectivo</b> con su valor y motivo. Si no lo haces, al cerrar aparecerá como faltante.</p>
+<h3>Cerrar</h3>
+<ol class="pasos-lista">
+  <li>Desde la Caja toca <b>Ver o cerrar turno</b>.</li>
+  <li>Cuenta el efectivo y escríbelo en <b>Contado</b>. Los demás medios compáralos con el cierre del datáfono o las transferencias; si los dejas vacíos, se toman iguales a lo esperado.</li>
+  <li>Revisa la <b>Diferencia</b>. Si algo no cuadra, explícalo en <b>Notas</b>.</li>
+  <li>Toca <b>Cerrar turno</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/turno-cerrar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/turno-cerrar.webp" alt="El cierre con un faltante de $ 2.000: queda a la vista antes de confirmar." width="1400" height="840" loading="lazy" /></a><figcaption>El cierre con un faltante de $ 2.000: queda a la vista antes de confirmar.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Esperado</dt><dd>Base + ventas en efectivo + abonos + entradas − salidas. Lo fiado no suma, porque no entró dinero.</dd></div>
+  <div><dt>Contado</dt><dd>Lo que tienes en la mano.</dd></div>
+  <div><dt>Diferencia</dt><dd>«Cuadra» si es igual. En rojo si falta, en amarillo si sobra.</dd></div>
+</dl>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Después de cerrar ya no se puede vender en ese turno. Para seguir vendiendo hay que abrir otro.</p>
+<p class="aviso">El administrador puede registrar movimientos y cerrar el turno de cualquier cajero. Para obligar a vender con turno abierto, enciende <b>Vender solo con turno de caja abierto</b> en Ajustes › Módulos › Ventas / POS.</p>
+    </section>
+
+    <section class="tema" id="comprobante">
+      <p class="tema__num">Tema 12 <span>Módulo Ventas / POS</span></p>
+      <h2>Comprobantes, ventas del día y factura</h2>
+      <p class="tema__resumen">Enviar, imprimir, buscar una venta y anularla.</p>
+<p>Al cobrar se abre el comprobante. <b>Enviar por WhatsApp</b> abre el chat con el texto ya escrito; solo falta que lo envíes. <b>Imprimir</b> sirve para impresora normal o de tirilla.</p>
+<figure class="captura"><a href="../img/comprobante.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/comprobante.webp" alt="El comprobante de la venta, con el código QR para pedir factura." width="1400" height="1092" loading="lazy" /></a><figcaption>El comprobante de la venta, con el código QR para pedir factura.</figcaption></figure>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> El comprobante no es una factura electrónica. La factura electrónica DIAN desde OptiLabs llega muy pronto.</p>
+<h3>Si el cliente pide factura</h3>
+<p>Cuando el administrador enciende <b>Pedir factura desde el comprobante</b>, el recibo lleva un código QR. El cliente lo escanea y deja sus datos desde su celular, sin dictarlos en la caja.</p>
+<figure class="captura captura--vertical"><a href="../img/celular-factura.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/celular-factura.webp" alt="Lo que ve el cliente al escanear el código." width="780" height="1600" loading="lazy" /></a><figcaption>Lo que ve el cliente al escanear el código.</figcaption></figure>
+<p>Las solicitudes llegan a <b>Ventas › Solicitudes de factura</b>. El administrador o el contador hace la factura en el programa de facturación y la marca como <b>atendida</b>. <b>Guardar en Clientes</b> completa los datos que faltaban en la ficha.</p>
+<h3>Ventas del día</h3>
+<p><b>Vender › Ventas</b> lista lo cobrado en el día y cuánto entró por cada medio de pago. Cambia la fecha en <b>Día</b> para ver otro. Lo fiado se muestra aparte de lo recibido.</p>
+<figure class="captura"><a href="../img/ventas.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/ventas.webp" alt="Ventas del día con el total por medio de pago." width="1400" height="784" loading="lazy" /></a><figcaption>Ventas del día con el total por medio de pago.</figcaption></figure>
+<h3>Anular una venta</h3>
+<ol class="pasos-lista">
+  <li>Abre la venta desde la lista.</li>
+  <li>Baja hasta el final, escribe el motivo y confirma la anulación.</li>
+</ol>
+<p>Los productos vuelven al inventario, la comisión se reversa y el cliente vuelve a su etapa anterior. La venta no se borra: queda marcada como anulada y no suma.</p>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Una venta fiada que ya tiene abonos no se puede anular hasta anular primero esos abonos.</p>
+    </section>
+
+    <section class="tema" id="cotizaciones">
+      <p class="tema__num">Tema 13 <span>Módulo Cotizaciones</span></p>
+      <h2>Cotizaciones</h2>
+      <p class="tema__resumen">Armar, enviar y convertir en venta.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Vender › Cotizaciones</b> y toca <b>Nueva cotización</b>.</li>
+  <li>Agrega los productos y las cantidades. Los precios y el IVA salen del catálogo.</li>
+  <li>Elige el cliente, revisa <b>Válida hasta</b> y agrega notas si hace falta.</li>
+  <li>Toca <b>Guardar cotización</b>. Queda en borrador.</li>
+  <li>Envíala con <b>Enviar por WhatsApp</b> o <b>Imprimir</b>, y toca <b>Marcar enviada</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/cotizacion-nueva.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cotizacion-nueva.webp" alt="Una cotización de tres productos." width="1400" height="700" loading="lazy" /></a><figcaption>Una cotización de tres productos.</figcaption></figure>
+<h3>Cuando el cliente responde</h3>
+<p>Si acepta, toca <b>El cliente aceptó</b>. Para cobrar, elige el medio de pago en <b>Convertir en venta</b> y toca <b>Registrar la venta</b>. Se vende con los precios cotizados, aunque el catálogo haya cambiado.</p>
+<figure class="captura"><a href="../img/cotizacion.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cotizacion.webp" alt="La cotización guardada, con las opciones para enviarla y venderla." width="1400" height="784" loading="lazy" /></a><figcaption>La cotización guardada, con las opciones para enviarla y venderla.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Borrador</dt><dd>Todavía la puedes editar.</dd></div>
+  <div><dt>Enviada</dt><dd>Ya la tiene el cliente. Si la editas, vuelve a borrador y toma los precios de hoy.</dd></div>
+  <div><dt>Aceptada</dt><dd>El cliente dijo que sí. Falta convertirla en venta.</dd></div>
+  <div><dt>Vencida</dt><dd>Pasó la fecha sin respuesta. Usa <b>Actualizar precios y vigencia</b> para revivirla.</dd></div>
+  <div><dt>Vendida</dt><dd>Ya es una venta. No se puede vender dos veces.</dd></div>
+</dl>
+<p class="aviso">Convertir usa un solo medio de pago. Si van a pagar con varios, haz la venta en la Caja.</p>
+    </section>
+
+    <section class="tema" id="cartera">
+      <p class="tema__num">Tema 14 <span>Módulo Cartera</span></p>
+      <h2>Fiados y abonos</h2>
+      <p class="tema__resumen">Vender a crédito, recibir pagos y cobrar.</p>
+<h3>Fiar una venta</h3>
+<ol class="pasos-lista">
+  <li>En la Caja agrega los productos y elige el cliente. Para fiar es obligatorio.</li>
+  <li>Toca <b>Crédito (fiado)</b>. Si deja una parte, usa <b>Dividir el pago</b>.</li>
+  <li>Toca <b>Cobrar</b>. La deuda queda a nombre del cliente con su fecha de vencimiento.</li>
+</ol>
+<figure class="captura"><a href="../img/caja-fiado.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/caja-fiado.webp" alt="Al elegir Crédito, la caja confirma a nombre de quién queda la deuda." width="1400" height="1092" loading="lazy" /></a><figcaption>Al elegir Crédito, la caja confirma a nombre de quién queda la deuda.</figcaption></figure>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> La venta se rechaza si el cliente está bloqueado, si supera su cupo o si tiene cuentas vencidas y el negocio decidió no fiar en ese caso.</p>
+<h3>Ver quién debe</h3>
+<p><b>Finanzas › Cartera</b> muestra el total por cobrar, lo vencido y a cada cliente con sus días de mora. <b>Por edades</b> separa la deuda según qué tan atrasada está.</p>
+<figure class="captura"><a href="../img/cartera.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cartera.webp" alt="Cartera: por cobrar, vencido y edades." width="1400" height="1008" loading="lazy" /></a><figcaption>Cartera: por cobrar, vencido y edades.</figcaption></figure>
+<h3>Recibir un abono</h3>
+<ol class="pasos-lista">
+  <li>Abre al cliente desde Cartera.</li>
+  <li>Escribe el <b>Valor</b> y elige con qué <b>Pagó</b>.</li>
+  <li>En <b>Aplicar a</b> deja <b>Las que vencen primero</b>, o elige una venta en particular.</li>
+  <li>Toca <b>Registrar abono</b>. Queda un recibo de caja numerado que puedes imprimir.</li>
+</ol>
+<figure class="captura"><a href="../img/cartera-cliente.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/cartera-cliente.webp" alt="La cuenta de un cliente: deuda, cupo, ventas pendientes y abonos." width="1400" height="1092" loading="lazy" /></a><figcaption>La cuenta de un cliente: deuda, cupo, ventas pendientes y abonos.</figcaption></figure>
+<p><b>Recordar por WhatsApp</b> abre el chat con el saldo escrito. <b>Imprimir</b> saca el estado de cuenta.</p>
+<h3>Cupo, plazo y bloqueo</h3>
+<dl class="campos">
+  <div><dt>Cupo (COP)</dt><dd>Lo máximo que puede deber ese cliente. 0 es sin límite.</dd></div>
+  <div><dt>Plazo (días)</dt><dd>Cuántos días tiene para pagar. Reemplaza el plazo general.</dd></div>
+  <div><dt>Bloquear</dt><dd>No se le puede volver a fiar hasta que lo desbloquees. Sigue pudiendo pagar.</dd></div>
+</dl>
+<p>Se cambian en <b>Condiciones de crédito</b>, dentro de la cuenta del cliente. Los valores generales están en Ajustes › Módulos › Cartera.</p>
+<h3>Recordatorios automáticos</h3>
+<p>En Ajustes › Módulos › Cartera puedes encender <b>Recordar los pagos por WhatsApp automáticamente</b>. Escribe a las 10:00 a. m., de lunes a sábado sin festivos, solo a quien autorizó el uso de sus datos. Necesita WhatsApp conectado y la plantilla aprobada por Meta, cuyo texto está en esa misma pantalla.</p>
+<p class="aviso">Solo el administrador anula un abono. Al anularlo, las ventas vuelven a deber.</p>
+    </section>
+
+    <section class="tema" id="crm">
+      <p class="tema__num">Tema 15 <span>Módulo CRM y embudo</span></p>
+      <h2>Clientes y CRM</h2>
+      <p class="tema__resumen">El embudo, la ficha de cada persona y las tareas.</p>
+<p>Cada persona está en una etapa del embudo. Con la primera compra pasa sola a <b>Cliente</b>, y si vuelve a comprar varias veces, a <b>Recurrente</b>. Si deja de comprar por mucho tiempo, pasa a <b>Inactivo</b>.</p>
+<figure class="captura"><a href="../img/crm.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/crm.webp" alt="El tablero del CRM. Arrastra una tarjeta o usa «Mover a…»." width="1400" height="1008" loading="lazy" /></a><figcaption>El tablero del CRM. Arrastra una tarjeta o usa «Mover a…».</figcaption></figure>
+<dl class="campos">
+  <div><dt>Tablero</dt><dd>Las personas por etapa.</dd></div>
+  <div><dt>Lista</dt><dd>Las mismas personas en una tabla, para buscar y filtrar.</dd></div>
+  <div><dt>Tareas</dt><dd>A quién hay que llamar o escribir, y cuándo.</dd></div>
+</dl>
+<h3>La ficha de una persona</h3>
+<p>Muestra cuánto ha comprado, su historial y sus tareas. Puedes dejar notas, crear una tarea con fecha y responsable, o moverla de etapa. Para pasarla a <b>Perdido</b> hay que escribir el motivo.</p>
+<figure class="captura"><a href="../img/crm-ficha.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/crm-ficha.webp" alt="La ficha con el resumen de compras y las tareas." width="1400" height="1008" loading="lazy" /></a><figcaption>La ficha con el resumen de compras y las tareas.</figcaption></figure>
+<h3>Hacer una tarea</h3>
+<ol class="pasos-lista">
+  <li>Abre <b>CRM › Tareas</b> y revisa las pendientes. <b>Mías</b> deja solo las tuyas.</li>
+  <li>Toca <b>Abrir WhatsApp</b>: el mensaje ya viene escrito.</li>
+  <li>Cuando la termines, toca <b>Hecha</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/crm-tareas.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/crm-tareas.webp" alt="Tareas pendientes con el mensaje sugerido." width="1400" height="868" loading="lazy" /></a><figcaption>Tareas pendientes con el mensaje sugerido.</figcaption></figure>
+<p class="aviso">Si alguien pide que no le escriban, abre su ficha y toca <b>Pidió no recibir mensajes</b>. Deja de recibir los automáticos.</p>
+<h3>Configurar el embudo</h3>
+<p>En <b>CRM › Configuración</b> cambias las etapas, su orden, las etiquetas y las reglas: cuántas compras hacen a alguien recurrente y cuántos días sin comprar lo vuelven inactivo.</p>
+<figure class="captura"><a href="../img/crm-config.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/crm-config.webp" alt="Las etapas del embudo." width="1400" height="1008" loading="lazy" /></a><figcaption>Las etapas del embudo.</figcaption></figure>
+<p class="aviso">Si el módulo CRM está apagado, en su lugar ves <b>Clientes</b>: una lista simple con sus datos.</p>
+    </section>
+
+    <section class="tema" id="whatsapp">
+      <p class="tema__num">Tema 16 <span>Módulo Asistente de WhatsApp</span></p>
+      <h2>WhatsApp y el asistente</h2>
+      <p class="tema__resumen">Conectarlo, enseñarle y atender los chats.</p>
+<p>Los mensajes que llegan al WhatsApp del negocio aparecen en <b>Clientes › WhatsApp</b>. El asistente responde solo con lo que le enseñaron y con el catálogo real. Cuando no sabe o el cliente lo pide, pasa la conversación al equipo.</p>
+<figure class="captura"><a href="../img/whatsapp.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/whatsapp.webp" alt="La bandeja: cada chat dice si lo atiende el asistente o una persona." width="1400" height="700" loading="lazy" /></a><figcaption>La bandeja: cada chat dice si lo atiende el asistente o una persona.</figcaption></figure>
+<dl class="campos">
+  <div><dt>La atiende el asistente</dt><dd>Está respondiendo solo. Puedes leer sin interrumpir.</dd></div>
+  <div><dt>La atiende una persona</dt><dd>El asistente dejó de escribir ahí. Arriba dice por qué la pasó.</dd></div>
+  <div><dt>Esperan a una persona</dt><dd>El filtro con los chats que necesitan que alguien conteste.</dd></div>
+</dl>
+<figure class="captura"><a href="../img/whatsapp-chat.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/whatsapp-chat.webp" alt="Un chat que el asistente pasó al equipo." width="1400" height="868" loading="lazy" /></a><figcaption>Un chat que el asistente pasó al equipo.</figcaption></figure>
+<ol class="pasos-lista">
+  <li>Abre <b>Esperan a una persona</b>.</li>
+  <li>Lee el motivo y responde en <b>Responder como…</b></li>
+  <li>Cuando termines, toca <b>Devolver al asistente</b> para que siga él.</li>
+</ol>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> WhatsApp solo deja responder dentro de las 24 horas siguientes al último mensaje del cliente.</p>
+<h3>Ponerlo a funcionar</h3>
+<ol class="pasos-lista">
+  <li>Entra a <b>Ajustes › Conexión de WhatsApp</b> y conecta el número con <b>Conectar WhatsApp</b>. Sigue los pasos de Meta.</li>
+  <li>Abre <b>Clientes › WhatsApp › Enseñar y probar</b> y escribe sobre tu negocio: qué vendes, horarios, formas de pago, domicilios y garantías.</li>
+  <li>Agrega <b>Reglas</b> (qué no debe decir) y <b>Preguntas frecuentes</b> con su respuesta exacta.</li>
+  <li>Hazle preguntas en <b>Pruébalo</b>. Nada de eso sale a WhatsApp.</li>
+  <li>Cuando responda bien, toca <b>Encender el asistente</b>.</li>
+</ol>
+<figure class="captura"><a href="../img/ensenar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/ensenar.webp" alt="Enseñar y probar, antes de encenderlo." width="1400" height="1092" loading="lazy" /></a><figcaption>Enseñar y probar, antes de encenderlo.</figcaption></figure>
+<p class="aviso">Si el botón Conectar WhatsApp no aparece, escríbenos y te acompañamos con la conexión. Hoy el asistente lee textos; a las notas de voz, fotos y documentos responde pidiendo que le escriban.</p>
+    </section>
+
+    <section class="tema" id="tienda">
+      <p class="tema__num">Tema 17 <span>Módulo Tienda en línea</span></p>
+      <h2>Abrir la tienda en línea</h2>
+      <p class="tema__resumen">Envíos, textos y productos publicados.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Ajustes › Tienda en línea</b>.</li>
+  <li>En <b>Envíos</b>, pon una tarifa para <b>Resto del país</b> y, si quieres, otras para tu zona.</li>
+  <li>Escribe el WhatsApp para preguntas, la frase de bienvenida y las políticas de envío y cambios.</li>
+  <li>En <b>Productos › Catálogo</b>, toca <b>Publicar todo en la tienda</b> o publica producto por producto.</li>
+  <li>Vuelve a la tienda y ábrela. Comparte la dirección que aparece ahí.</li>
+</ol>
+<figure class="captura"><a href="../img/tienda.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/tienda.webp" alt="Las tarifas de envío y la presentación de la tienda." width="1400" height="1092" loading="lazy" /></a><figcaption>Las tarifas de envío y la presentación de la tienda.</figcaption></figure>
+<p>El pedido mínimo, el envío gratis y las horas para confirmar están en <b>Ajustes › Módulos › Tienda en línea</b>.</p>
+<p class="aviso">El texto de cambios y retracto es un modelo basado en la Ley 1480. Ajústalo a tu negocio.</p>
+    </section>
+
+    <section class="tema" id="pedidos">
+      <p class="tema__num">Tema 18 <span>Módulo Tienda en línea</span></p>
+      <h2>Pedidos de la tienda en línea</h2>
+      <p class="tema__resumen">Confirmar, despachar y marcar la entrega.</p>
+<p>El cliente pide sin crear cuenta y paga al recibir. El pedido avanza por cuatro pestañas: <b>Por confirmar</b>, <b>Por despachar</b>, <b>En camino</b> y <b>Cerrados</b>.</p>
+<figure class="captura"><a href="../img/pedidos.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/pedidos.webp" alt="La bandeja de pedidos." width="1400" height="672" loading="lazy" /></a><figcaption>La bandeja de pedidos.</figcaption></figure>
+<ol class="pasos-lista">
+  <li>Abre el pedido y toca <b>Confirmar por WhatsApp</b>. Cuando el cliente diga que sí, toca <b>Confirmar pedido</b>.</li>
+  <li>Copia los <b>Datos para la guía</b> y crea la guía en el portal de Interrapidísimo, con pago contraentrega por el valor a recaudar.</li>
+  <li>Pega el número de guía y toca <b>Marcar como enviado</b>.</li>
+  <li>Cuando lo reciba, toca <b>Marcar como entregado</b>. En ese momento se registra la venta y se descuenta del inventario.</li>
+</ol>
+<figure class="captura"><a href="../img/pedido.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/pedido.webp" alt="Un pedido por confirmar, con los datos listos para la guía." width="1400" height="1008" loading="lazy" /></a><figcaption>Un pedido por confirmar, con los datos listos para la guía.</figcaption></figure>
+<p>Si no se pudo entregar, usa <b>Marcar como devuelto</b> y escribe qué pasó.</p>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Un pedido que nadie confirma en el plazo definido se cancela solo, y sus productos vuelven a estar disponibles.</p>
+<h3>Recaudo</h3>
+<p>Interrapidísimo cobra al entregar y te gira después. En <b>Recaudo por recibir</b> marca las guías que pagó y escribe cuánto recibiste: la diferencia es su comisión.</p>
+    </section>
+
+    <section class="tema" id="comisiones">
+      <p class="tema__num">Tema 19 <span>Módulo Comisiones y referidos</span></p>
+      <h2>Comisiones</h2>
+      <p class="tema__resumen">Cuánto ganan los referidores y cómo pagarles.</p>
+<p>Cuando en la caja se escribe el código de un referidor, su comisión se calcula sola sobre lo que pagó el cliente, IVA incluido.</p>
+<figure class="captura"><a href="../img/comisiones.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/comisiones.webp" alt="Comisionistas con lo pendiente y lo ya pagado." width="1400" height="868" loading="lazy" /></a><figcaption>Comisionistas con lo pendiente y lo ya pagado.</figcaption></figure>
+<h3>Crear un comisionista</h3>
+<ol class="pasos-lista">
+  <li>En <b>Finanzas › Comisiones</b> toca <b>Nuevo comisionista</b>.</li>
+  <li>Escribe su nombre, un <b>código de referido</b> fácil de recordar y su <b>% base</b>.</li>
+  <li>Si un producto paga distinto, defínelo en <b>% por producto</b>. Ese porcentaje reemplaza al base.</li>
+</ol>
+<h3>Liquidar y pagar</h3>
+<ol class="pasos-lista">
+  <li>Abre al comisionista y revisa lo pendiente.</li>
+  <li>Elige la <b>Fecha de corte</b> y toca <b>Crear liquidación</b>.</li>
+  <li>Cuando le pagues, márcala como pagada con la referencia del pago.</li>
+</ol>
+<figure class="captura"><a href="../img/liquidar.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/liquidar.webp" alt="Lo pendiente de un comisionista y la fecha de corte." width="1400" height="1008" loading="lazy" /></a><figcaption>Lo pendiente de un comisionista y la fecha de corte.</figcaption></figure>
+<p class="aviso">Si anulan una venta cuya comisión ya se pagó, el ajuste se descuenta en la siguiente liquidación.</p>
+    </section>
+
+    <section class="tema" id="personal">
+      <p class="tema__num">Tema 20 <span>Módulo Personal y turnos</span></p>
+      <h2>Personal, turnos y horas extra</h2>
+      <p class="tema__resumen">Programar, confirmar y cerrar la quincena.</p>
+<p>Sirve para saber cuánto trabajó cada persona y cuánto se le debe en extras y recargos. Los empleados no necesitan usuario en OptiLabs.</p>
+<ol class="pasos-lista">
+  <li>En <b>Personal › Empleados</b> registra a cada persona con su documento, cargo, jornada y salario.</li>
+  <li>En <b>Personal › Turnos</b> toca <b>Programar turno</b> y elige a quiénes, el día y las horas. <b>Copiar la semana anterior</b> ahorra trabajo.</li>
+  <li>Cuando pase el día, entra a los turnos y confirma a qué hora entró y salió cada quien. Si alguien no vino, registra la ausencia.</li>
+</ol>
+<figure class="captura"><a href="../img/turnos.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/turnos.webp" alt="La semana por empleado, con las extras previstas." width="1400" height="1008" loading="lazy" /></a><figcaption>La semana por empleado, con las extras previstas.</figcaption></figure>
+<figure class="captura"><a href="../img/turno-nuevo.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/turno-nuevo.webp" alt="Programar un turno a una o varias personas." width="1400" height="1008" loading="lazy" /></a><figcaption>Programar un turno a una o varias personas.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Turno normal</dt><dd>Parte de la jornada. Si se queda más tiempo, eso es extra.</dd></div>
+  <div><dt>Turno extra</dt><dd>Por fuera de la jornada: todas sus horas se pagan como extra.</dd></div>
+  <div><dt>Pasa el límite</dt><dd>La persona supera las horas extra que permite la ley.</dd></div>
+  <div><dt>Sin descanso</dt><dd>Siete días seguidos sin un día libre.</dd></div>
+</dl>
+<h3>Horas extra y recargos</h3>
+<p><b>Personal › Horas extra</b> clasifica lo confirmado: nocturno desde las 7 p. m., dominical y festivo, y extras. Los porcentajes siguen la ley colombiana según la fecha de cada turno.</p>
+<figure class="captura"><a href="../img/horas.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/horas.webp" alt="La quincena con las horas y el valor por persona." width="1400" height="1008" loading="lazy" /></a><figcaption>La quincena con las horas y el valor por persona.</figcaption></figure>
+<ol class="pasos-lista">
+  <li>Revisa que no queden turnos por confirmar. Sus horas no cuentan hasta que se confirmen.</li>
+  <li>Abre a una persona para ver el detalle por día.</li>
+  <li>Toca <b>Exportar a Excel</b> para llevarlo a la nómina.</li>
+  <li>Cuando termine el periodo, ciérralo desde esta misma pantalla.</li>
+</ol>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Al cerrar, los turnos de ese periodo ya no se pueden cambiar. Solo el administrador puede anular el último cierre.</p>
+<p class="aviso">El resultado es una pre-nómina: no incluye seguridad social, prestaciones ni la nómina electrónica.</p>
+    </section>
+
+    <section class="tema" id="reportes">
+      <p class="tema__num">Tema 21 <span>Módulo Reportes</span></p>
+      <h2>Reportes</h2>
+      <p class="tema__resumen">Ventas, productos y medios de pago por periodo.</p>
+<p>Elige <b>Hoy</b>, <b>7 días</b>, <b>30 días</b>, <b>Este mes</b>, <b>Mes anterior</b> o tus propias fechas. Todo se compara con el periodo anterior de igual duración.</p>
+<figure class="captura"><a href="../img/reportes.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/reportes.webp" alt="Los últimos 30 días comparados con los 30 anteriores." width="1400" height="1092" loading="lazy" /></a><figcaption>Los últimos 30 días comparados con los 30 anteriores.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Ventas netas</dt><dd>Lo vendido sin contar las ventas anuladas.</dd></div>
+  <div><dt>Ticket promedio</dt><dd>Ventas netas dividido por número de ventas: cuánto gasta cada compra.</dd></div>
+  <div><dt>Clientes</dt><dd>Cuántas personas distintas compraron y cuántas son nuevas.</dd></div>
+  <div><dt>Productos más vendidos</dt><dd>Lo que más sale en el periodo.</dd></div>
+  <div><dt>Métodos de pago</dt><dd>Cuánto entró por cada medio.</dd></div>
+</dl>
+<p class="aviso"><b>Exportar ventas (CSV)</b> descarga las ventas del periodo. El archivo abre directo en Excel.</p>
+    </section>
+
+    <section class="tema" id="archivos">
+      <p class="tema__num">Tema 22</p>
+      <h2>Archivos para el contador</h2>
+      <p class="tema__resumen">Los libros de ventas y compras, y los saldos.</p>
+<ol class="pasos-lista">
+  <li>Entra a <b>Finanzas › Para el contador</b>.</li>
+  <li>Elige <b>Desde</b> y <b>Hasta</b>, y toca <b>Cambiar periodo</b>.</li>
+  <li>Descarga cada archivo con <b>Descargar CSV</b>. Abre directo en Excel.</li>
+</ol>
+<figure class="captura"><a href="../img/contador.webp" target="_blank" rel="noopener" aria-label="Ver la imagen en grande"><img src="../img/contador.webp" alt="Los cuatro archivos y el periodo elegido." width="1400" height="784" loading="lazy" /></a><figcaption>Los cuatro archivos y el periodo elegido.</figcaption></figure>
+<dl class="campos">
+  <div><dt>Libro de ventas</dt><dd>Una fila por venta y tarifa (IVA, INC, exento, excluido), con cliente, documento y DV. Al final, los totales sin las anuladas.</dd></div>
+  <div><dt>Libro de compras</dt><dd>Las compras recibidas por tarifa, con la factura del proveedor y su NIT. Al final, el IVA descontable. Necesita el módulo Compras.</dd></div>
+  <div><dt>Cuentas por cobrar</dt><dd>Lo que deben los clientes hoy, con días vencidos. Necesita Cartera.</dd></div>
+  <div><dt>Cuentas por pagar</dt><dd>Lo que se debe a proveedores hoy. Necesita Compras.</dd></div>
+</dl>
+<p class="aviso aviso--ojo"><b>Ten en cuenta.</b> Son un apoyo para la contabilidad. No reemplazan la factura electrónica ni los reportes a la DIAN.</p>
+    </section>
+
+    <section class="tema" id="plan">
+      <p class="tema__num">Tema 23</p>
+      <h2>Plan y pagos</h2>
+      <p class="tema__resumen">La prueba, la mensualidad y qué pasa si se vence.</p>
+<p>Empiezas con 14 días de prueba. Después pagas la mensualidad desde <b>Ajustes › Plan y pagos</b> con PSE, Nequi, tarjeta o botón Bancolombia. Cada pago suma un mes.</p>
+<dl class="campos">
+  <div><dt>Hasta 7 días después de vencer</dt><dd>Todo funciona, con un aviso.</dd></div>
+  <div><dt>Del día 8 al 30</dt><dd>Solo lectura: puedes consultar, pero no registrar ventas. La tienda se cierra y el asistente deja de responder.</dd></div>
+  <div><dt>Desde el día 31</dt><dd>Cuenta suspendida. Solo se abre la página de pago.</dd></div>
+</dl>
+<p class="aviso">Tus datos no se borran. Al pagar, todo vuelve a funcionar.</p>
+    </section>
+
+    <section class="tema" id="ayuda">
+      <p class="tema__num">Tema 24</p>
+      <h2>Problemas frecuentes</h2>
+      <p class="tema__resumen">Qué hacer cuando algo no sale.</p>
+<dl class="campos">
+  <div><dt>No aparece una sección del menú</dt><dd>El módulo está apagado o tu plan no lo incluye. Revisa Ajustes › Módulos.</dd></div>
+  <div><dt>A alguien no le llega la invitación</dt><dd>Que revise el correo no deseado. En Ajustes › Equipo toca <b>Reenviar</b>; hay que esperar 5 minutos entre un envío y otro.</dd></div>
+  <div><dt>Un producto quedó en negativo</dt><dd>Se vendió más de lo registrado. Haz un conteo de ese producto.</dd></div>
+  <div><dt>Una venta quedó mal</dt><dd>Anúlala con su motivo y hazla de nuevo. Las ventas no se editan.</dd></div>
+  <div><dt>No deja fiar</dt><dd>El cliente está bloqueado, superó su cupo o tiene cuentas vencidas. Revisa su cuenta en Cartera.</dd></div>
+  <div><dt>La plataforma quedó en solo lectura</dt><dd>La mensualidad está vencida. Paga en Ajustes › Plan y pagos.</dd></div>
+</dl>
+<p class="aviso">¿Sigue igual? Escríbenos por WhatsApp al +57 302 298 7677 y cuéntanos qué estabas haciendo. Una captura de pantalla ayuda mucho.</p>
+    </section>
+  </article>
+</main>
+
+<div class="oscuro oscuro--pie" data-tema="oscuro">
+  <footer class="pie">
+    <div class="contenedor pie__arriba">
+      <div class="pie__marca">
+        <a href="../../" class="nav__marca"><img src="../../Logo-OptiLabs.jpg" alt="" width="30" height="30" /><span>OptiLabs</span></a>
+        <p>El sistema que pone tu negocio en orden.</p>
+      </div>
+      <nav class="pie__columna" aria-label="Manuales">
+        <a href="../../manuales/primeros-pasos/">Primeros pasos</a>
+        <a href="../../manuales/administrador/">Administrador</a>
+        <a href="../../manuales/vendedor/">Vendedor</a>
+        <a href="../../manuales/contador/">Contador</a>
+        <a href="../../manuales/consulta/">Solo consulta</a>
+      </nav>
+      <div class="pie__columna">
+        <a href="https://wa.me/573022987677?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20OptiLabs." target="_blank" rel="noopener">+57 302 298 7677</a>
+        <a href="mailto:optilabs.col@gmail.com">optilabs.col@gmail.com</a>
+        <a href="https://optilabs-plataforma.vercel.app/login">Entrar a mi cuenta</a>
+      </div>
+      <div class="pie__columna">
+        <a href="https://www.instagram.com/optilabs.col/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@optilabs4" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="contenedor pie__abajo">
+      <span>© <span id="anio">2026</span> OptiLabs. Todos los derechos reservados.</span>
+      <span>Hecho en Colombia</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../../script.js"></script>
+<script src="../../manuales/manuales.js"></script>
+</body>
+</html>

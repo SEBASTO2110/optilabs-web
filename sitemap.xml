@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://optilabs.com.co/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/primeros-pasos/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/administrador/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/vendedor/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/contador/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://optilabs.com.co/manuales/consulta/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
